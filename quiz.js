@@ -740,7 +740,7 @@
                             <p class="quiz-ticket-desc">${escapeHtml(getCategoryDescription(categoryKey))}</p>
                         </div>
                         <div class="quiz-category-best-badge" title="${escapeHtml(t('quiz.statsBestAttempt'))}: ${bestScore}/10">
-                            <span class="quiz-category-best-icon" aria-hidden="true">🏅</span>
+                            <span class="quiz-category-best-label">${escapeHtml(t('quiz.statsBestAttempt'))}</span>
                             <span class="quiz-category-best-text">${bestScore}/10</span>
                         </div>
                     </div>
@@ -1387,7 +1387,7 @@
 
         const burst = document.createElement('div');
         burst.className = 'quiz-confetti-layer';
-        const colors = ['#facc15', '#38bdf8', '#34d399', '#f472b6', '#fb7185', '#a78bfa'];
+        const colors = ['var(--accent)', 'var(--land)', 'var(--text-2)'];
         const pieces = 36;
 
         for (let i = 0; i < pieces; i += 1) {
@@ -1507,12 +1507,12 @@
 
     function initBackgroundSlideshow() {
         const images = [
-            'assets/backgrounds/bg1.jpg',
-            'assets/backgrounds/bg2.jpeg',
-            'assets/backgrounds/bg3.jpg',
-            'assets/backgrounds/bg4.jpg',
-            'assets/backgrounds/bg5.jpg',
-            'assets/backgrounds/bg6.jpg'
+            'assets/backgrounds/bg1.webp',
+            'assets/backgrounds/bg2.webp',
+            'assets/backgrounds/bg3.webp',
+            'assets/backgrounds/bg4.webp',
+            'assets/backgrounds/bg5.webp',
+            'assets/backgrounds/bg6.webp'
         ];
         const layers = [
             document.querySelector('.menu-bg-a'),

@@ -126,8 +126,8 @@
                 <div class="login-icon">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                 </div>
-                <h2 class="login-title">Supabase not configured</h2>
-                <p class="login-subtitle">See <code>supabase_config.txt</code> to enable accounts.</p>`;
+                <h2 class="login-title">${esc(t('stats.notConfigured'))}</h2>
+                <p class="login-subtitle">${esc(t('stats.notConfiguredHint'))}</p>`;
         }
 
         async function handleSendLink() {
@@ -186,9 +186,9 @@
         }
 
         document.addEventListener('DOMContentLoaded', () => {
-            const imgs = ['assets/backgrounds/bg1.jpg','assets/backgrounds/bg2.jpeg',
-                          'assets/backgrounds/bg3.jpg','assets/backgrounds/bg4.jpg',
-                          'assets/backgrounds/bg5.jpg','assets/backgrounds/bg6.jpg'];
+            const imgs = ['assets/backgrounds/bg1.webp','assets/backgrounds/bg2.webp',
+                          'assets/backgrounds/bg3.webp','assets/backgrounds/bg4.webp',
+                          'assets/backgrounds/bg5.webp','assets/backgrounds/bg6.webp'];
             const layers = [document.querySelector('.menu-bg-a'), document.querySelector('.menu-bg-b')];
             let cur = 0;
             let active = 0;

@@ -75,25 +75,16 @@
             </div>
             <div class="local-records-grid">
                 <div class="record-card">
-                    <div class="record-card-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
-                    </div>
                     <div class="record-card-label" data-i18n="difficulty.easy">Easy</div>
-                    <div class="record-card-time" id="local-easy">—</div>
+                    <div class="record-card-time" id="local-easy">--:--</div>
                 </div>
                 <div class="record-card">
-                    <div class="record-card-icon record-card-icon--medium">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><circle cx="12" cy="12" r="10"/><line x1="8" y1="15" x2="16" y2="15"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
-                    </div>
                     <div class="record-card-label" data-i18n="difficulty.medium">Medium</div>
-                    <div class="record-card-time" id="local-medium">—</div>
+                    <div class="record-card-time" id="local-medium">--:--</div>
                 </div>
                 <div class="record-card">
-                    <div class="record-card-icon record-card-icon--hard">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><circle cx="12" cy="12" r="10"/><path d="M16 16s-1.5-2-4-2-4 2-4 2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
-                    </div>
                     <div class="record-card-label" data-i18n="difficulty.hard">Hard</div>
-                    <div class="record-card-time" id="local-hard">—</div>
+                    <div class="record-card-time" id="local-hard">--:--</div>
                 </div>
             </div>
         </section>
@@ -174,7 +165,7 @@
                 return d.toLocaleDateString(window.i18n ? window.i18n.currentLang : 'en', {
                     day: 'numeric', month: 'short', year: 'numeric'
                 });
-            } catch (_) { return '—'; }
+            } catch (_) { return '--:--'; }
         }
 
         function escHtml(str) {
@@ -206,7 +197,7 @@
                 const el  = document.getElementById('local-' + diff);
                 if (!el) return;
                 const val = localStorage.getItem('bestTime_' + diff);
-                el.textContent = val ? fmtTime(parseInt(val, 10)) : '—';
+                el.textContent = val ? fmtTime(parseInt(val, 10)) : '--:--';
                 el.classList.toggle('record-card-time--set', !!val);
             });
         }
@@ -363,8 +354,8 @@
 
             st.rows.forEach((row, i) => {
                 const rank    = i + 1;
-                const name    = escHtml(row.display_name || '—');
-                const country = escHtml(row.player_country || '—');
+                const name    = escHtml(row.display_name || '-');
+                const country = escHtml(row.player_country || '-');
                 const time    = escHtml(fmtTime(row.time_ms));
                 const date    = escHtml(fmtDate(row.created_at));
                 const rowCls  = rank <= 3 ? ` lb-row-top lb-row-top-${rank}` : '';
@@ -676,9 +667,9 @@
 
         document.addEventListener('DOMContentLoaded', () => {
             const images = [
-                'assets/backgrounds/bg1.jpg', 'assets/backgrounds/bg2.jpeg',
-                'assets/backgrounds/bg3.jpg', 'assets/backgrounds/bg4.jpg',
-                'assets/backgrounds/bg5.jpg', 'assets/backgrounds/bg6.jpg'
+                'assets/backgrounds/bg1.webp', 'assets/backgrounds/bg2.webp',
+                'assets/backgrounds/bg3.webp', 'assets/backgrounds/bg4.webp',
+                'assets/backgrounds/bg5.webp', 'assets/backgrounds/bg6.webp'
             ];
             const layers = [
                 document.querySelector('.menu-bg-a'),

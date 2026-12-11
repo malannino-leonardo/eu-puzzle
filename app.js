@@ -1186,8 +1186,8 @@
         // Solid Pin Shape
         const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
         path.setAttribute('d', 'M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z');
-        path.setAttribute('fill', 'var(--error-color)');
-        path.setAttribute('stroke', '#fff');
+        path.style.fill = 'var(--marker-fill)';
+        path.style.stroke = 'var(--marker-stroke)';
         path.setAttribute('stroke-width', '1.5');
         
         // White Dot in center
@@ -1195,7 +1195,7 @@
         dot.setAttribute('cx', '12');
         dot.setAttribute('cy', '9');
         dot.setAttribute('r', '3.5');
-        dot.setAttribute('fill', '#fff');
+        dot.style.fill = 'var(--marker-stroke)';
         
         pinGroup.appendChild(path);
         pinGroup.appendChild(dot);
@@ -1238,13 +1238,6 @@
         
         const popup = document.createElement('div');
         popup.className = 'anchored-popup';
-        // Inline styles to ensure overriding
-        popup.style.background = '#ffffff';
-        popup.style.color = '#000000';
-        popup.style.border = 'none';
-        popup.style.borderRadius = '16px';
-        popup.style.boxShadow = '0 10px 30px rgba(0,0,0,0.25), 0 0 0 1px rgba(0,0,0,0.05)';
-        popup.style.overflow = 'hidden';
         
         // Random fact: prefer translated facts array, then single translated fact, then raw Italian facts array
         let factText = '';
@@ -1261,54 +1254,22 @@
         // Header
         const h3 = document.createElement('h3');
         h3.textContent = translatedName;
-        h3.style.color = '#ffffff';
-        h3.style.background = 'linear-gradient(135deg, #6366f1 0%, #4f46e5 100%)';
-        h3.style.padding = '18px 20px 14px 20px'; // Increased padding
-        h3.style.margin = '0';
-        h3.style.fontSize = '1.4rem';
-        h3.style.fontWeight = '700';
-        h3.style.textTransform = 'uppercase';
-        h3.style.letterSpacing = '0.5px';
-        h3.style.borderBottom = '4px solid #fbbf24'; // Thicker accent
 
         // Close Button
         const closeBtn = document.createElement('button');
         closeBtn.className = 'popup-close';
         closeBtn.textContent = '×';
         closeBtn.setAttribute('aria-label', window.i18n ? window.i18n.t('popup.close') : 'Chiudi');
-        closeBtn.style.position = 'absolute';
-        closeBtn.style.top = '12px';
-        closeBtn.style.right = '12px';
-        closeBtn.style.background = 'rgba(255,255,255,0.2)';
-        closeBtn.style.border = 'none';
-        closeBtn.style.color = '#ffffff';
-        closeBtn.style.width = '32px'; // Bigger touch target
-        closeBtn.style.height = '32px';
-        closeBtn.style.borderRadius = '50%';
-        closeBtn.style.cursor = 'pointer';
-        closeBtn.style.zIndex = '10';
-        closeBtn.style.fontSize = '1.5rem';
-        closeBtn.style.display = 'flex';
-        closeBtn.style.alignItems = 'center';
-        closeBtn.style.justifyContent = 'center';
 
         // Details Container
         const detailsContainer = document.createElement('div');
         detailsContainer.className = 'popup-details';
-        detailsContainer.style.padding = '20px'; // More breathing room
-        detailsContainer.style.background = '#ffffff';
-        detailsContainer.style.color = '#000000';
 
         const addRow = (label, value) => {
             if (!value) return;
             const row = document.createElement('div');
             row.className = 'popup-row';
-            row.style.marginBottom = '12px';
-            row.style.color = '#000000';
-            row.style.paddingBottom = '10px';
-            row.style.borderBottom = '1px solid #f0f0f0';
-            
-            row.innerHTML = `<strong style="color: #6366f1; display:block; margin-bottom:4px; font-size:0.8rem; text-transform:uppercase; letter-spacing:1px;">${label}</strong><div class="popup-row-value" style="color: #333333; font-weight:600; font-size:1.1rem;">${value}</div>`;
+            row.innerHTML = `<strong>${label}</strong><div class="popup-row-value">${value}</div>`;
             detailsContainer.appendChild(row);
         };
 
@@ -1324,12 +1285,7 @@
         const factDiv = document.createElement('div');
         if (factText) {
             factDiv.className = 'popup-fact';
-            factDiv.style.backgroundColor = '#f0f4ff';
-            factDiv.style.padding = '18px 20px'; 
-            factDiv.style.color = '#333333';
-            factDiv.style.borderTop = '1px solid #e5ecff';
-            // Bigger font for fact
-            factDiv.innerHTML = `<strong style="color: #6366f1; display:block; margin-bottom:8px; font-weight:700; font-size:0.9rem; text-transform:uppercase; letter-spacing:0.5px;">${window.i18n ? window.i18n.t('popup.fact') : 'Curiosit\u00e0'}</strong><span style="font-size: 1.05rem; line-height: 1.6;">${factText}</span>`;
+            factDiv.innerHTML = `<strong>${window.i18n ? window.i18n.t('popup.fact') : 'Curiosit\u00e0'}</strong><span>${factText}</span>`;
         }
 
         popup.appendChild(h3);
@@ -2375,7 +2331,7 @@
             statsEl.innerHTML = difficulties.map(d => {
                 const best = localStorage.getItem(`bestTime_${d}`);
                 const isActive = d === state.difficulty;
-                const timeStr = best ? timerSystem.formatTime(parseInt(best)) : '—';
+                const timeStr = best ? timerSystem.formatTime(parseInt(best)) : '--:--';
                 return `<div class="stats-row${isActive ? ' stats-row--active' : ''}">
                     <span class="stats-label">${labels[d]}</span>
                     <span class="stats-value">${timeStr}</span>
@@ -2676,8 +2632,8 @@
         const overlay = document.querySelector('.loading-overlay');
         if (overlay) {
             overlay.innerHTML = `
-                <svg class="error-icon" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2" width="48" height="48"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
-                <p class="loading-text" style="color: #ef4444;">${message}</p>
+                <svg class="error-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+                <p class="loading-text loading-text--error">${message}</p>
             `;
         }
     }
@@ -2755,7 +2711,7 @@
         ring.setAttribute('cy', svgPoint.y);
         ring.setAttribute('r', '0');
         ring.setAttribute('fill', 'none');
-        ring.setAttribute('stroke', '#10b981');
+        ring.style.stroke = 'var(--accent)';
         ring.setAttribute('stroke-width', '5');
         state.svg.appendChild(ring);
 
@@ -2765,14 +2721,14 @@
         ring2.setAttribute('cy', svgPoint.y);
         ring2.setAttribute('r', '0');
         ring2.setAttribute('fill', 'none');
-        ring2.setAttribute('stroke', '#818cf8');
+        ring2.style.stroke = 'var(--land-hover)';
         ring2.setAttribute('stroke-width', '3');
         state.svg.appendChild(ring2);
 
         // Burst particles
         const particles = [];
         const numParticles = 8;
-        const colors = ['#10b981', '#34d399', '#818cf8', '#fbbf24', '#6ee7b7', '#a78bfa', '#10b981', '#34d399'];
+        const colors = ['var(--accent)', 'var(--land-hover)'];
 
         for (let i = 0; i < numParticles; i++) {
             const angle = (i / numParticles) * Math.PI * 2 + Math.random() * 0.3;
@@ -2781,7 +2737,7 @@
             circle.setAttribute('cx', svgPoint.x);
             circle.setAttribute('cy', svgPoint.y);
             circle.setAttribute('r', 2.5 + Math.random() * 2);
-            circle.setAttribute('fill', colors[i]);
+            circle.style.fill = colors[i % colors.length];
             state.svg.appendChild(circle);
             particles.push({ el: circle, angle, speed, delay: Math.random() * 60 });
         }
@@ -3436,14 +3392,14 @@
         marker.setAttribute('orient', 'auto');
         const arrowPath = document.createElementNS(ns, 'path');
         arrowPath.setAttribute('d', 'M0,0 L0,6 L8,3 z');
-        arrowPath.setAttribute('fill', '#f59e0b');
+        arrowPath.style.fill = 'var(--accent)';
         marker.appendChild(arrowPath);
         defs.appendChild(marker);
         g.appendChild(defs);
 
         const makeArrow = () => {
             const line = document.createElementNS(ns, 'line');
-            line.setAttribute('stroke', '#f59e0b');
+            line.style.stroke = 'var(--accent)';
             line.setAttribute('stroke-width', '4');
             line.setAttribute('stroke-dasharray', '12 6');
             line.setAttribute('stroke-dashoffset', '0');
@@ -3461,7 +3417,7 @@
         const makeDot = () => {
             const c = document.createElementNS(ns, 'circle');
             c.setAttribute('r', '7');
-            c.setAttribute('fill', '#f59e0b');
+            c.style.fill = 'var(--accent)';
             c.setAttribute('class', 'tutorial-snap-dot');
             return c;
         };
@@ -3475,7 +3431,7 @@
         const ring = document.createElementNS(ns, 'circle');
         ring.setAttribute('r', '12');
         ring.setAttribute('fill', 'none');
-        ring.setAttribute('stroke', '#f59e0b');
+        ring.style.stroke = 'var(--accent)';
         ring.setAttribute('stroke-width', '3');
         ring.setAttribute('class', 'tutorial-snap-target');
         if (state.difficulty !== 'easy') {

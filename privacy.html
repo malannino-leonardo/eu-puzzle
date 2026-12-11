@@ -51,30 +51,54 @@
 
     <main class="stats-main privacy-main" role="main">
         <article class="privacy-card">
-            <p class="privacy-intro" data-i18n="privacy.intro">EU Puzzle stores only what is needed to run the game.</p>
+            <p class="privacy-updated" data-i18n="privacy.updated">Last updated: 11 December 2026</p>
+            <p class="privacy-intro" data-i18n="privacy.intro">EU Puzzle is a free educational game. This page explains what data it uses, why, who handles it and what your rights are under the EU General Data Protection Regulation (GDPR).</p>
 
             <section class="privacy-section">
-                <h2 data-i18n="privacy.localTitle">Data stored locally (your browser only)</h2>
-                <p data-i18n="privacy.localItems">Game settings (volume, font size) · Personal best times per difficulty · Language preference · Guest identity (random ID + name)</p>
+                <h2 data-i18n="privacy.controllerTitle">Who is responsible</h2>
+                <p data-i18n="privacy.controllerText">The data controller is Leonardo Malannino, who owns the EU Puzzle project. For questions or requests about your data, write to leonardo.malannino@gmail.com.</p>
             </section>
 
             <section class="privacy-section">
-                <h2 data-i18n="privacy.cloudTitle">Data sent to the global leaderboard (Supabase)</h2>
-                <p data-i18n="privacy.cloudItems">Display name (username or Guest_NNNN) · Best completion time · Difficulty · Optional: your country · If signed in: your email address</p>
+                <h2 data-i18n="privacy.localTitle">Playing without an account</h2>
+                <p data-i18n="privacy.localText">The game saves your settings, language, best times, quiz results, the tutorials you have seen and a guest name with a random ID in your browser's local storage. This stays on your device. EU Puzzle uses no cookies, no analytics and no advertising. This storage is only used for features you ask for, so it doesn't need your consent.</p>
             </section>
 
             <section class="privacy-section">
-                <h2 data-i18n="privacy.authTitle">Authentication</h2>
-                <p data-i18n="privacy.authText">Sign-in uses Supabase magic links (email OTP). Your email is stored securely by Supabase and is never shared or sold.</p>
+                <h2 data-i18n="privacy.leaderboardTitle">Leaderboard</h2>
+                <p data-i18n="privacy.leaderboardText">If you submit a time, the leaderboard stores your display name (your username or a Guest_NNNN name), the time, the difficulty, the date and your country if you add it. Guest entries also store the random guest ID so your best time can be updated. Anyone can see the name, country, time and date on the leaderboard. Submitting is your choice, and that choice is the legal basis (consent, GDPR Art. 6(1)(a)).</p>
+            </section>
+
+            <section class="privacy-section">
+                <h2 data-i18n="privacy.accountTitle">Account</h2>
+                <p data-i18n="privacy.accountText">An account is optional. To create one you give your email address, which is used only to send you a sign-in link and to keep your times and quiz results on your account. You can also add a username and a country. While you are signed in, your browser keeps a sign-in session in local storage. This data is processed to provide the account you asked for (GDPR Art. 6(1)(b)). It is never sold or used for marketing.</p>
+            </section>
+
+            <section class="privacy-section">
+                <h2 data-i18n="privacy.providersTitle">Who else handles the data</h2>
+                <p data-i18n="privacy.providersText">Supabase stores the leaderboard and accounts and sends the sign-in emails, using servers in the EU. Netlify hosts the website and, like any web host, processes your IP address to deliver the pages. Some code libraries load from jsDelivr, unpkg, d3js.org and cdnjs (Cloudflare), so your browser also connects to them and they receive your IP address. Some of these companies are based in the United States. Any transfer outside the EU relies on the safeguards the GDPR requires, such as the EU-US Data Privacy Framework or standard contractual clauses.</p>
+            </section>
+
+            <section class="privacy-section">
+                <h2 data-i18n="privacy.retentionTitle">How long data is kept</h2>
+                <p data-i18n="privacy.retentionText">Data in your browser stays until you clear it. Leaderboard entries, profiles and quiz results stay until you delete your account or ask for them to be removed. Hosting and service providers keep technical logs for the periods they set.</p>
+            </section>
+
+            <section class="privacy-section">
+                <h2 data-i18n="privacy.rightsTitle">Your rights</h2>
+                <p data-i18n-html="privacy.rightsText">You can ask to see, correct, delete or export your data, to limit or object to how it is used, and you can withdraw your consent at any time. You can also complain to the Italian data protection authority, the <a href="https://www.garanteprivacy.it" target="_blank" rel="noopener noreferrer">Garante per la protezione dei dati personali</a>, or to the authority in your own country. No decisions about you are made automatically.</p>
+            </section>
+
+            <section class="privacy-section">
+                <h2 data-i18n="privacy.childrenTitle">Children</h2>
+                <p data-i18n="privacy.childrenText">Anyone can play as a guest. If you are under 14, ask a parent or guardian before creating an account, as Italian law requires.</p>
             </section>
 
             <section class="privacy-section">
                 <h2 data-i18n="privacy.deleteTitle">Deleting your data</h2>
-                <p data-i18n="privacy.deleteLocal">Clear your browser's localStorage to remove all local data.</p>
-                <p data-i18n="privacy.deleteCloud">Sign in and use the Account page to delete your leaderboard entry.</p>
+                <p data-i18n="privacy.deleteLocal">To remove everything kept on your device, clear this site's data in your browser settings.</p>
+                <p data-i18n="privacy.deleteCloud">To remove your account, profile, leaderboard times and quiz results, sign in and use Delete account on the Account page. To remove a guest entry from the leaderboard, ask through the contact above.</p>
             </section>
-
-            <p class="privacy-contact" data-i18n="privacy.contact">Questions? Open an issue on GitHub.</p>
         </article>
     </main>
 
@@ -89,9 +113,9 @@
 
         document.addEventListener('DOMContentLoaded', () => {
             const images = [
-                'assets/backgrounds/bg1.jpg', 'assets/backgrounds/bg2.jpeg',
-                'assets/backgrounds/bg3.jpg', 'assets/backgrounds/bg4.jpg',
-                'assets/backgrounds/bg5.jpg', 'assets/backgrounds/bg6.jpg'
+                'assets/backgrounds/bg1.webp', 'assets/backgrounds/bg2.webp',
+                'assets/backgrounds/bg3.webp', 'assets/backgrounds/bg4.webp',
+                'assets/backgrounds/bg5.webp', 'assets/backgrounds/bg6.webp'
             ];
             const layers = [
                 document.querySelector('.menu-bg-a'),

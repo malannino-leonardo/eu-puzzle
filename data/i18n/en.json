@@ -10,30 +10,30 @@
     "credits": "Credits",
     "feedback": "Feedback",
     "github": "GitHub",
-    "quizMode": "Quiz Mode",
+    "quizMode": "Quiz",
     "newMode": "New"
   },
   "settings": {
     "title": "Settings",
-    "fontSize": "Text Size",
+    "fontSize": "Text size",
     "small": "Small",
     "medium": "Medium",
     "large": "Large",
     "xlarge": "XL",
     "audio": "Audio",
-    "masterVolume": "Master Volume",
-    "sfx": "Sound Effects",
+    "masterVolume": "Main volume",
+    "sfx": "Sound effects",
     "music": "Music",
-    "playMusic": "Play Music"
+    "playMusic": "Play music"
   },
   "credits": {
     "title": "Credits",
     "development": "Development",
-    "geoData": "Geographic Data",
+    "geoData": "Map data",
     "libraries": "Libraries",
-    "audioAssets": "Audio Assets",
-    "topoJsonRole": "TopoJSON data processing",
-    "audioRole": "Audio assets (CC0 license)"
+    "audioAssets": "Sounds and music",
+    "topoJsonRole": "Turns the map data into TopoJSON",
+    "audioRole": "Sounds and music (CC0 license)"
   },
   "game": {
     "title": "EU Puzzle",
@@ -43,14 +43,14 @@
     "hint": "Hint",
     "tutorial": "Tutorial",
     "settings": "Settings",
-    "completed": "COMPLETED!",
-    "completedMsg": "You rebuilt the European Union!",
+    "completed": "Puzzle complete",
+    "completedMsg": "All 27 countries are back in place",
     "yourTime": "Your time",
     "personalBests": "Personal bests",
     "exploreMap": "Explore the map",
     "deviceWarning": {
       "title": "Device not supported",
-      "description": "This puzzle game is currently only available on tablets and desktop computers."
+      "description": "The puzzle needs a bigger screen. Open it on a tablet or a computer."
     },
     "difficulty": {
       "easy": "Easy",
@@ -63,104 +63,104 @@
     "capital": "Capital",
     "population": "Population",
     "area": "Area",
-    "fact": "Fun Fact",
+    "fact": "Did you know",
     "connected": "Connected",
     "notConnected": "Not connected",
     "na": "N/A",
-    "notAvailable": "Information not available."
+    "notAvailable": "No information for this country yet"
   },
   "popup": {
     "capital": "Capital",
     "population": "Population",
     "area": "Area",
-    "fact": "Fun Fact",
+    "fact": "Did you know",
     "close": "Close"
   },
   "confirm": {
-    "discardTitle": "Discard your progress?",
-    "discardMsg": "You have already connected {count} countries. Are you sure you want to restart?",
-    "tutorialTitle": "Discard your progress?",
-    "tutorialMsg": "You have already connected {count} countries. Starting the tutorial will reset the game.",
-    "menuTitle": "Go back to the menu?",
-    "menuMsg": "You have connected {count} countries. Going back to the menu will lose your progress.",
+    "discardTitle": "Start over?",
+    "discardMsg": "You have joined {count} countries so far. Starting over shuffles every piece again.",
+    "tutorialTitle": "Open the tutorial?",
+    "tutorialMsg": "You have joined {count} countries so far. The tutorial starts a new game, so this one will be lost.",
+    "menuTitle": "Leave this game?",
+    "menuMsg": "You have joined {count} countries so far. If you go back to the menu, this game will be lost.",
     "menuProceed": "Go to menu",
-    "accountTitle": "Go to your account page?",
-    "accountMsg": "You have connected {count} countries. Going to your account page will lose your progress.",
-    "accountProceed": "Go to account",
-    "proceed": "Proceed and restart",
-    "tutorialProceed": "Proceed to tutorial",
+    "accountTitle": "Leave this game?",
+    "accountMsg": "You have joined {count} countries so far. If you open your account page, this game will be lost.",
+    "accountProceed": "Open account",
+    "proceed": "Start over",
+    "tutorialProceed": "Open tutorial",
     "cancel": "Cancel"
   },
   "welcome": {
-    "title": "European Union Puzzle",
-    "subtitle": "Rebuild the EU map by connecting all 27 member countries!",
-    "leftClick": "Drag Pieces",
-    "rightClick": "Pan",
+    "title": "EU Puzzle",
+    "subtitle": "The 27 member states are scattered across the table. Put the map of the European Union back together.",
+    "leftClick": "Drag a piece",
+    "rightClick": "Move the map",
     "scrollWheel": "Zoom",
     "skip": "Skip",
-    "start": "Start Tutorial"
+    "start": "Start the tutorial"
   },
   "tutorial": {
     "step": "Step",
     "of": "of",
     "close": "Done",
     "back": "Back",
-    "next": "Next →",
-    "startBtn": "Start!",
+    "next": "Next",
+    "startBtn": "Start playing",
     "welcome": {
-      "title": "Welcome!",
-      "text": "You are here to rebuild the map of the European Union. The 27 countries are scattered and your goal is to put them back in their place! This tutorial will guide you step by step."
+      "title": "Welcome",
+      "text": "Your job is to rebuild the map of the European Union. The 27 countries are scattered around the screen, and you put each one back where it belongs. This short tutorial shows you how."
     },
     "board": {
-      "title": "The Game Area",
-      "text": "This is the playing area. The puzzle pieces are scattered around here. Depending on your difficulty, you will need to drag them to their correct spot or snap them together."
+      "title": "The board",
+      "text": "This is where you play. The pieces start scattered across it. Depending on the difficulty, you either drop each piece on its outline or join neighbouring countries together."
     },
     "snapEasy": {
-      "title": "Drag to the Outline",
-      "text": "Drag France to its matching outline on the board. The piece will automatically snap into place when you get close enough!"
+      "title": "Drop it on the outline",
+      "text": "Drag France onto its outline. Once it gets close enough, it clicks into place on its own."
     },
     "snapMedium": {
-      "title": "Snap the Borders",
-      "text": "Snap France to Germany. Bring the two countries closer until they join automatically. Golden arrows will show you the direction!"
+      "title": "Join the borders",
+      "text": "Move France next to Germany. When the shared border lines up, the two pieces join. The gold arrows point the way."
     },
     "rotateHard": {
-      "title": "Rotate & Snap",
-      "text": "In Hard mode, pieces are rotated. Right-click or scroll with your mouse over France to rotate it until it's upright, then snap it to Germany!"
+      "title": "Turn, then join",
+      "text": "On Hard, every piece starts turned. Right-click France, or scroll over it, until it sits upright, then join it to Germany."
     },
     "info": {
-      "title": "Info and Curiosities",
-      "text": "Now that you have placed the piece, click the map pin to discover real information and facts! Note: when you connect countries this tab will open automatically."
+      "title": "Facts about each country",
+      "text": "Click the map pin to read the capital, the population and a fact about the country. From now on this panel opens by itself each time you join a country."
     },
     "progress": {
-      "title": "Progress Bar",
-      "text": "Here you see how many countries you have already connected. The goal is to bring the counter to 27 out of 27!"
+      "title": "Your progress",
+      "text": "This counter shows how many countries you have joined. You finish when it reads 27 of 27."
     },
     "settings": {
       "title": "Settings",
-      "text": "From the Settings button you can adjust the volume of the music and sound effects, and change the text size for better readability."
+      "text": "Settings lets you change the music and sound effect volume, and make the text bigger if it is hard to read."
     },
     "reopen": {
-      "title": "Reopen the Tutorial",
-      "text": "Have doubts during the game? Press the 'Tutorial' button at the top of the page to reopen this guide at any time!"
+      "title": "Open the tutorial again",
+      "text": "If you forget how something works, press Tutorial at the top of the page to see this guide again."
     },
     "hint": {
       "title": "Hint",
-      "text": "Are you stuck? This button highlights the smallest country not yet connected. Use it sparingly so you don't lose the taste for the challenge!"
+      "text": "Stuck? This button points out the smallest country you have not joined yet. Try not to lean on it too much."
     },
     "reset": {
-      "title": "Restart",
-      "text": "If you want to start over, use the Reset button. All pieces are reshuffled and you can try again at your leisure!"
+      "title": "Start over",
+      "text": "Reset shuffles every piece so you can start again from scratch."
     },
     "ready": {
-      "title": "You're Ready!",
-      "text": "Now you know everything you need. Good luck rebuilding the European Union! Remember: you can always reopen this tutorial from the button at the top. You can do it!"
+      "title": "That's everything",
+      "text": "You know how to play now. If you need this guide again, it is under the Tutorial button at the top. Good luck."
     }
   },
   "loading": {
-    "map": "Loading map..."
+    "map": "Loading the map…"
   },
   "error": {
-    "loadGame": "Error loading the game. Please reload the page."
+    "loadGame": "The game didn't load. Reload the page to try again."
   },
   "cluster": {
     "label": "{names} and {count} more countries"
@@ -173,113 +173,123 @@
   },
   "stats": {
     "title": "Statistics",
-    "localRecords": "Local Records",
-    "globalLeaderboard": "Global Leaderboard",
-    "personalBests": "Personal Bests",
-    "submitScore": "Submit Score",
+    "localRecords": "Your records",
+    "globalLeaderboard": "Leaderboard",
+    "personalBests": "Your best times",
+    "submitScore": "Submit time",
     "asUser": "as {name}",
-    "viewLeaderboard": "View Leaderboard",
+    "viewLeaderboard": "See the leaderboard",
     "submitting": "Submitting…",
-    "submitted": "Record saved!",
-    "submittedWithRank": "Record saved! You are now #{rank} on the leaderboard.",
-    "notImproved": "No improvement this time.",
-    "notImprovedWithRank": "No improvement this time. You are currently #{rank}.",
-    "submitError": "Submit failed",
-    "dbUnavailable": "The database is not available at the moment. Please try again later.",
-    "noEntries": "No entries yet. Be the first!",
+    "submitted": "Time saved",
+    "submittedWithRank": "Time saved. You are #{rank} on the leaderboard.",
+    "notImproved": "Not faster than your best this time",
+    "notImprovedWithRank": "Not faster than your best this time. You are still #{rank}.",
+    "submitError": "Couldn't submit your time",
+    "dbUnavailable": "This project's database is currently paused due to inactivity, so accounts and the leaderboard aren't available.",
+    "noEntries": "No times yet. Finish a puzzle to set the first one.",
     "colPlayer": "Player",
     "colCountry": "Country",
     "colTime": "Time",
     "colDate": "Date",
     "showMore": "Show more",
     "loading": "Loading…",
-    "notConfigured": "Global leaderboard is not configured.",
-    "notConfiguredHint": "See supabase_config.txt for setup instructions.",
+    "notConfigured": "The database is paused",
+    "notConfiguredHint": "This project's database is currently paused due to inactivity, so accounts and the leaderboard aren't available.",
     "backAriaLabel": "Back to main menu"
   },
   "auth": {
-    "signInHint": "Sign in to save your record to your account.",
-    "signInForRecord": "Log in to save to account",
-    "sendMagicLink": "Send Magic Link",
+    "signInHint": "Sign in to keep this time on your account.",
+    "signInForRecord": "Sign in to save it",
+    "sendMagicLink": "Email me a sign-in link",
     "sending": "Sending…",
-    "magicLinkRateLimit": "Too many login attempts. Please wait a minute and try again.",
-    "magicLinkTemporaryError": "Login service is temporarily unavailable. Please try again shortly.",
-    "magicLinkGenericError": "Unable to send the magic link right now. Please try again.",
-    "linkSent": "Check your inbox — click the magic link to sign in!",
-    "enterEmail": "Enter your email",
-    "emailPlaceholder": "your@email.com",
+    "magicLinkRateLimit": "Too many sign-in attempts. Wait a minute and try again.",
+    "magicLinkTemporaryError": "Sign-in isn't available: this project's database is currently paused due to inactivity.",
+    "magicLinkGenericError": "The sign-in link couldn't be sent. Try again.",
+    "linkSent": "Check your inbox and open the link to sign in.",
+    "enterEmail": "Your email",
+    "emailPlaceholder": "you@example.com",
     "guestNote": "Playing as {name}",
     "loggedInAs": "Signed in as",
-    "setUsernameHint": "Set a username to appear on the leaderboard.",
-    "setUsername": "Set Username",
-    "editProfile": "Edit Profile",
-    "signOut": "Sign Out",
+    "setUsernameHint": "Pick a username to show up on the leaderboard.",
+    "setUsername": "Pick a username",
+    "editProfile": "Edit profile",
+    "signOut": "Sign out",
     "setupTitle": "Set up your profile",
-    "setupDesc": "Choose a username to appear on the global leaderboard.",
+    "setupDesc": "This is the name other players see on the leaderboard.",
     "usernameLabel": "Username",
     "countryLabel": "Your country",
     "optional": "(optional)",
     "usernamePlaceholder": "YourName",
     "countryPlaceholder": "e.g. Italy",
     "saveProfile": "Save",
-    "saveAndSubmit": "Save & Submit",
+    "saveAndSubmit": "Save and submit",
     "saving": "Saving…",
-    "usernameRequired": "Please enter a username.",
-    "usernameTaken": "That username is already taken.",
+    "usernameRequired": "Enter a username.",
+    "usernameTaken": "Someone already has that username.",
     "cancel": "Cancel",
-    "banner": "Sign in to save your records to your account and appear on the global leaderboard.",
-    "bannerBtn": "Sign Up / Login",
+    "banner": "Sign in to keep your times on your account and appear on the leaderboard.",
+    "bannerBtn": "Sign in",
     "dismiss": "Dismiss",
-    "loginTitle": "Sign In",
-    "loginSubtitle": "No password needed — we'll send a magic link to your inbox.",
-    "backToGame": "Back to Game",
-    "backToStats": "Back to Statistics",
-    "linkSentTitle": "Check your inbox!",
-    "linkSentDesc": "Click the magic link in your email to sign in. You can close this tab.",
-    "profileTitle": "Your Profile",
+    "loginTitle": "Sign in",
+    "loginSubtitle": "No password. We email you a link, and opening it signs you in.",
+    "backToGame": "Back to the game",
+    "backToStats": "Back to statistics",
+    "linkSentTitle": "Check your inbox",
+    "linkSentDesc": "Open the link in the email to sign in. You can close this tab.",
+    "profileTitle": "Your profile",
     "accountPageTitle": "Account",
     "accountRequiresLogin": "Sign in to manage your account.",
-    "goToLogin": "Go to Login",
+    "goToLogin": "Sign in",
     "deleteAccountTitle": "Delete account",
-    "deleteAccountHint": "This permanently removes your profile and leaderboard records.",
+    "deleteAccountHint": "This removes your profile and your leaderboard times for good.",
     "deleteAccount": "Delete account",
-    "deleteAccountWarn": "This action cannot be undone. Are you sure?",
+    "deleteAccountWarn": "You can't undo this. Delete your account?",
     "deleteAccountConfirm": "Yes, delete",
     "deleting": "Deleting…",
-    "deleteAccountFailed": "Unable to delete account.",
+    "deleteAccountFailed": "Your account couldn't be deleted.",
     "deleteAccountDone": "Account deleted."
   },
   "privacy": {
-    "title": "Privacy Policy",
-    "intro": "EU Puzzle stores only what is needed to run the game.",
-    "localTitle": "Data stored locally (your browser only)",
-    "localItems": "Game settings (volume, font size) · Personal best times per difficulty · Language preference · Guest identity (random ID + name)",
-    "cloudTitle": "Data sent to the global leaderboard (Supabase)",
-    "cloudItems": "Display name (username or Guest_NNNN) · Best completion time · Difficulty · Optional: your country · If signed in: your email address",
-    "authTitle": "Authentication",
-    "authText": "Sign-in uses Supabase magic links (email OTP). Your email is stored securely by Supabase and is never shared or sold.",
+    "title": "Privacy",
+    "updated": "Last updated: 11 December 2026",
+    "intro": "EU Puzzle is a free educational game. This page explains what data it uses, why, who handles it and what your rights are under the EU General Data Protection Regulation (GDPR).",
+    "controllerTitle": "Who is responsible",
+    "controllerText": "The data controller is Leonardo Malannino, who owns the EU Puzzle project. For questions or requests about your data, write to leonardo.malannino@gmail.com.",
+    "localTitle": "Playing without an account",
+    "localText": "The game saves your settings, language, best times, quiz results, the tutorials you have seen and a guest name with a random ID in your browser's local storage. This stays on your device. EU Puzzle uses no cookies, no analytics and no advertising. This storage is only used for features you ask for, so it doesn't need your consent.",
+    "leaderboardTitle": "Leaderboard",
+    "leaderboardText": "If you submit a time, the leaderboard stores your display name (your username or a Guest_NNNN name), the time, the difficulty, the date and your country if you add it. Guest entries also store the random guest ID so your best time can be updated. Anyone can see the name, country, time and date on the leaderboard. Submitting is your choice, and that choice is the legal basis (consent, GDPR Art. 6(1)(a)).",
+    "accountTitle": "Account",
+    "accountText": "An account is optional. To create one you give your email address, which is used only to send you a sign-in link and to keep your times and quiz results on your account. You can also add a username and a country. While you are signed in, your browser keeps a sign-in session in local storage. This data is processed to provide the account you asked for (GDPR Art. 6(1)(b)). It is never sold or used for marketing.",
+    "providersTitle": "Who else handles the data",
+    "providersText": "Supabase stores the leaderboard and accounts and sends the sign-in emails, using servers in the EU. Netlify hosts the website and, like any web host, processes your IP address to deliver the pages. Some code libraries load from jsDelivr, unpkg, d3js.org and cdnjs (Cloudflare), so your browser also connects to them and they receive your IP address. Some of these companies are based in the United States. Any transfer outside the EU relies on the safeguards the GDPR requires, such as the EU-US Data Privacy Framework or standard contractual clauses.",
+    "retentionTitle": "How long data is kept",
+    "retentionText": "Data in your browser stays until you clear it. Leaderboard entries, profiles and quiz results stay until you delete your account or ask for them to be removed. Hosting and service providers keep technical logs for the periods they set.",
+    "rightsTitle": "Your rights",
+    "rightsText": "You can ask to see, correct, delete or export your data, to limit or object to how it is used, and you can withdraw your consent at any time. You can also complain to the Italian data protection authority, the <a href=\"https://www.garanteprivacy.it\" target=\"_blank\" rel=\"noopener noreferrer\">Garante per la protezione dei dati personali</a>, or to the authority in your own country. No decisions about you are made automatically.",
+    "childrenTitle": "Children",
+    "childrenText": "Anyone can play as a guest. If you are under 14, ask a parent or guardian before creating an account, as Italian law requires.",
     "deleteTitle": "Deleting your data",
-    "deleteLocal": "Clear your browser's localStorage to remove all local data.",
-    "deleteCloud": "Sign in and use the Account page to delete your leaderboard entry.",
-    "contact": "Questions? Open an issue on GitHub."
+    "deleteLocal": "To remove everything kept on your device, clear this site's data in your browser settings.",
+    "deleteCloud": "To remove your account, profile, leaderboard times and quiz results, sign in and use Delete account on the Account page. To remove a guest entry from the leaderboard, ask through the contact above."
   },
   "difficulty": {
     "title": "Choose difficulty",
-    "subtitle": "Select your level before starting",
+    "subtitle": "Pick a level before you start",
     "recommended": "Recommended",
     "easy": "Easy",
-    "easyDesc": "Guide outlines + wide snap radius",
-    "easyF1": "✓ Country silhouettes visible",
-    "easyF2": "✓ Easy snapping",
+    "easyDesc": "Outlines on the board, pieces snap from far away",
+    "easyF1": "Country outlines shown",
+    "easyF2": "Pieces snap from far away",
     "medium": "Medium",
-    "mediumDesc": "No outlines, standard snap radius",
-    "medF1": "✓ Empty board",
-    "medF2": "✓ Normal snapping",
+    "mediumDesc": "No outlines, normal snapping",
+    "medF1": "Empty board",
+    "medF2": "Normal snapping",
     "hard": "Hard",
-    "hardDesc": "Rotated pieces, precise snapping",
-    "hardF1": "✓ Pieces start rotated",
-    "hardF2": "✓ Right-click = rotate 90°",
-    "hardF3": "✓ Reduced snap radius"
+    "hardDesc": "Pieces start turned, snapping is tight",
+    "hardF1": "Every piece starts turned",
+    "hardF2": "Right-click turns a piece 90°",
+    "hardF3": "You have to place pieces precisely"
   },
   "countries": {
     "100": {
@@ -318,7 +328,7 @@
       "name": "Cyprus",
       "capital": "Nicosia",
       "facts": [
-        "Geographically in Asia but culturally and politically European.",
+        "Cyprus lies in Asia, but culturally and politically it is part of Europe.",
         "The goddess Aphrodite is said to have been born here.",
         "Commandaria is the world's oldest wine still in production.",
         "Nicosia is the only divided capital in the world.",
@@ -462,7 +472,7 @@
       "name": "Ireland",
       "capital": "Dublin",
       "facts": [
-        "The harp is the national symbol — Ireland is the only country with a musical instrument as its symbol.",
+        "The harp is Ireland's national symbol. No other country uses a musical instrument as its emblem.",
         "Halloween derives from the ancient Celtic festival of Samhain.",
         "Saint Patrick was not Irish; he was Romano-British.",
         "The Titanic was built in Belfast on the island of Ireland.",
@@ -516,7 +526,7 @@
         "The geographical centre of Europe is located here according to some calculations.",
         "The Hill of Crosses hosts over 100,000 crosses.",
         "In the 14th century Lithuania was the largest country in Europe.",
-        "The stork is the national bird and greatly loved.",
+        "The white stork is Lithuania's national bird.",
         "At Easter it is 'Grandma Easter' who brings eggs, not the Easter bunny.",
         "Fried garlic bread is the most popular snack in Lithuania.",
         "Lithuania has one of the fastest public internet connections in the world."
@@ -594,7 +604,7 @@
         "Portugal produces 50% of the world's cork.",
         "The Vasco da Gama Bridge is the longest in Europe.",
         "Port wine takes its name from the city of Porto.",
-        "Portuguese explorers Magellan and Vasco da Gama mapped the world.",
+        "Portuguese explorers such as Vasco da Gama and Magellan led some of the first voyages around Africa and across the globe.",
         "Portugal is home to the world's oldest bookshop (Bertrand, Lisbon).",
         "Painted tiles called Azulejos are a national symbol of Portugal.",
         "Fado music is a UNESCO intangible cultural heritage.",
@@ -615,7 +625,7 @@
         "The Danube Delta is a UNESCO biosphere reserve.",
         "Romanian is a Romance language, similar to Italian.",
         "The Merry Cemetery of Săpânța is famous for its colourful crosses.",
-        "Romania has a rich tradition of folk costumes and crafts."
+        "Romanian villages still keep the tradition of embroidered folk costumes."
       ]
     },
     "703": {
@@ -645,7 +655,7 @@
         "There is one vineyard for every 70 inhabitants in Slovenia.",
         "Mount Triglav is the national symbol depicted on the flag.",
         "Slovenia has one of the largest bear populations in Europe.",
-        "Lake Bled with its island is a world-famous icon.",
+        "Lake Bled, with its little church on an island, is one of the best-known sights in Slovenia.",
         "Melania Trump is originally from Slovenia.",
         "Skiing is the national sport of Slovenia."
       ]
@@ -677,7 +687,7 @@
         "Spotify and Skype were both born in Sweden.",
         "Moose accidents are a real hazard on Swedish roads.",
         "Nobel Prizes are awarded in Sweden (except the Peace Prize).",
-        "Fika (coffee break) is a sacred social institution in Sweden.",
+        "Fika, the Swedish coffee break, is a daily habit at work and at home.",
         "Sweden has 267,570 islands, more than any other country.",
         "Sweden recycles 99% of household waste."
       ]
@@ -716,29 +726,29 @@
     }
   },
   "quiz": {
-    "heroTitle": "EU Quiz Mode",
-    "heroSubtitle": "Pick one of the 4 sections and answer 10 questions.",
-    "pageTitle": "EU Quiz Mode",
+    "heroTitle": "EU quiz",
+    "heroSubtitle": "Pick a topic and answer 10 questions",
+    "pageTitle": "EU quiz",
     "backToMenu": "Back to menu",
-    "bannerTitle": "EU Quiz Mode",
-    "bannerSubtitle": "Choose one of 4 sections and answer 10 questions in each category.",
+    "bannerTitle": "EU quiz",
+    "bannerSubtitle": "Four topics, 10 questions each",
     "bannerCta": "Start quiz",
     "progress": "Question {current} of {total}",
-    "chooseAnotherCategory": "Choose another category",
+    "chooseAnotherCategory": "Pick another topic",
     "nextQuestion": "Next question",
     "finishQuiz": "Finish quiz",
-    "feedbackCorrect": "Correct!",
-    "feedbackWrong": "Not quite.",
-    "reopenExplanation": "Reopen explanation",
+    "feedbackCorrect": "Correct",
+    "feedbackWrong": "Not quite",
+    "reopenExplanation": "Show the explanation again",
     "correctAnswerLabel": "Correct answer:",
     "gotIt": "Got it",
-    "imageCaption": "Related visual clue for this question.",
+    "imageCaption": "A picture related to this question",
     "imageAlt": "Quiz image for {category}, question {number}",
     "imageMissingAlt": "Image not available yet",
-    "resultTitle": "Section completed!",
+    "resultTitle": "Topic finished",
     "resultTitleQuizCompleted": "Quiz completed",
-    "resultScore": "You scored {score} out of {total}.",
-    "retryCategory": "Retry this category",
+    "resultScore": "You got {score} out of {total} right.",
+    "retryCategory": "Try this topic again",
     "sourceLabel": "Source:",
     "sourceDefaultLabel": "EU official website",
     "reviewAnswers": "Review answers",
@@ -747,8 +757,8 @@
     "yourAnswer": "Your answer:",
     "notAnswered": "Not answered",
     "shareTitle": "Share your result",
-    "shareHint": "You scored {score}/{total}. Let your friends know!",
-    "shareMessage": "I scored {score}/{total} in the \"{category}\" category on EU Puzzle. Try it too!",
+    "shareHint": "You got {score}/{total}. Send it to a friend.",
+    "shareMessage": "I got {score}/{total} on \"{category}\" in EU Puzzle. Can you beat it?",
     "shareNative": "Share",
     "shareNativeSuccess": "Result shared.",
     "shareX": "Share on X",
@@ -758,23 +768,23 @@
     "copyResult": "Copy result",
     "shareCopied": "Result copied to clipboard.",
     "shareCopyFailed": "Could not copy the result.",
-    "sharePopupBlocked": "Popup blocked by the browser. Allow popups and try again.",
+    "sharePopupBlocked": "Your browser blocked the share window. Allow pop-ups for this site and try again.",
     "categories": {
       "whatIsEu": {
         "title": "What is the European Union?",
-        "description": "Origins, values, treaties and member states."
+        "description": "Where it came from, what it stands for, its treaties and members"
       },
       "howEuWorks": {
         "title": "How does the EU work?",
-        "description": "Institutions, laws, budget and decisions."
+        "description": "Institutions, laws, the budget and how decisions get made"
       },
       "euInDailyLife": {
-        "title": "How is the EU relevant to your personal life?",
-        "description": "Rights, mobility, money and practical benefits."
+        "title": "What does the EU change in your life?",
+        "description": "Your rights, travel, money and everyday benefits"
       },
       "euAgenda": {
         "title": "What's on the EU's agenda?",
-        "description": "Climate, digital transition, security and growth."
+        "description": "Climate, digital, security and the economy"
       }
     },
     "questions": {
@@ -788,9 +798,9 @@
             "32"
           ],
           "answer": 0,
-          "explanation": "The European Union currently has 27 member states.",
+          "explanation": "The EU has 27 member states.",
           "imageLink": "assets/quiz-images/what-is-eu/q01.png",
-          "correctAnswerDetail": "The correct answer is \"27\". The EU evolved from the 6-country European Coal and Steel Community (1951) and the EEC created by the Treaty of Rome (1957). It became the European Union with the Maastricht Treaty on 1 November 1993, expanded in major rounds in 2004, 2007, and 2013, and now has 27 members after the UK withdrawal in 2020.",
+          "correctAnswerDetail": "The correct answer is \"27\". The EU started with six countries in the European Coal and Steel Community (1951) and the EEC, set up by the Treaty of Rome in 1957. The Maastricht Treaty turned it into the European Union on 1 November 1993. It grew mostly in 2004, 2007 and 2013, and has had 27 members since the UK left in 2020.",
           "source": {
             "url": "https://european-union.europa.eu/principles-countries-history/eu-countries_it",
             "label": "EU official website"
@@ -807,7 +817,7 @@
           "answer": 1,
           "explanation": "The Maastricht Treaty established the EU in 1993.",
           "imageLink": "assets/quiz-images/what-is-eu/q02.png",
-          "correctAnswerDetail": "The correct answer is \"Maastricht Treaty\". Signed in 1992 and entering into force on 1 November 1993, the Maastricht Treaty formally created the European Union and introduced EU citizenship. It also laid foundations for Economic and Monetary Union that later led to the euro.",
+          "correctAnswerDetail": "The correct answer is \"Maastricht Treaty\". The Maastricht Treaty was signed in 1992 and came into force on 1 November 1993. It created the European Union and EU citizenship, and it set out the plan for economic and monetary union that later produced the euro.",
           "source": {
             "url": "https://culture.ec.europa.eu/it/cultural-heritage/initiatives-and-success-stories/european-heritage-label/european-heritage-label-sites/maastricht-treaty-the-netherlands",
             "label": "EU official website"
@@ -822,9 +832,9 @@
             "Luxembourg City"
           ],
           "answer": 2,
-          "explanation": "Most key EU institutions are based in Brussels.",
+          "explanation": "Most of the main EU institutions are in Brussels.",
           "imageLink": "assets/quiz-images/what-is-eu/q03.png",
-          "correctAnswerDetail": "The correct answer is \"Brussels\". Brussels became the main working seat of key EU institutions when the Commission and Council administrations concentrated there from 1958 onward. It later hosted regular European Council summits, and since the Lisbon era it has functioned as the practical political center of EU decision-making.",
+          "correctAnswerDetail": "The correct answer is \"Brussels\". The Commission and the Council moved most of their staff to Brussels from 1958 onward. European Council summits later settled there too, so although the EU has no official capital, most of its decisions are made in Brussels.",
           "source": {
             "url": "https://commission.europa.eu/get-involved/visit-european-commission/visitors-centre_en",
             "label": "EU official website"
@@ -841,7 +851,7 @@
           "answer": 1,
           "explanation": "The single market allows free movement of goods, services, capital and people.",
           "imageLink": "assets/quiz-images/what-is-eu/q04.png",
-          "correctAnswerDetail": "The correct answer is \"Remove barriers to trade and movement\". The single market was completed on 1 January 1993, building on the Treaty of Rome (1957) and the Single European Act (1986). Its purpose is free movement of goods, services, capital, and people across participating countries.",
+          "correctAnswerDetail": "The correct answer is \"Remove barriers to trade and movement\". The single market was completed on 1 January 1993, building on the Treaty of Rome (1957) and the Single European Act (1986). Goods, services, money and people can move between the member countries without border barriers.",
           "source": {
             "url": "https://commission.europa.eu/topics/single-market_en",
             "label": "EU official website"
@@ -856,9 +866,9 @@
             "Closed borders"
           ],
           "answer": 2,
-          "explanation": "Human dignity is one of the core values listed in EU treaties.",
+          "explanation": "Human dignity is one of the values written into the EU treaties.",
           "imageLink": "assets/quiz-images/what-is-eu/q05.png",
-          "correctAnswerDetail": "The correct answer is \"Human dignity\". Human dignity is explicitly protected in Article 2 of the Treaty on European Union and is central to modern EU constitutional values. The Charter of Fundamental Rights, proclaimed in 2000 and made legally binding in 2009, reinforced this legal foundation.",
+          "correctAnswerDetail": "The correct answer is \"Human dignity\". Article 2 of the Treaty on European Union names human dignity as one of the EU's values. The Charter of Fundamental Rights, proclaimed in 2000, became legally binding in 2009 and protects it in law.",
           "source": {
             "url": "https://commission.europa.eu/topics/human-rights/your-fundamental-rights-eu/know-your-rights/dignity_en",
             "label": "EU official website"
@@ -873,9 +883,9 @@
             "12 EU institutions"
           ],
           "answer": 1,
-          "explanation": "The 12 stars symbolize unity, solidarity and harmony, not member count.",
+          "explanation": "The 12 stars stand for unity, solidarity and harmony. They don't count the members.",
           "imageLink": "assets/quiz-images/what-is-eu/q06.png",
-          "correctAnswerDetail": "The correct answer is \"Unity and harmony\". The 12-star design was first adopted by the Council of Europe in 1955 and later by the European Communities in 1986. The number does not represent member states; it symbolizes completeness, unity, and solidarity over time.",
+          "correctAnswerDetail": "The correct answer is \"Unity and harmony\". The Council of Europe adopted the 12-star flag in 1955, and the European Communities took it up in 1986. Twelve is a traditional number for completeness, so it stays the same however many countries join.",
           "source": {
             "url": "https://european-union.europa.eu/news-and-events/news-and-stories/flying-eu-flag-40-years-2025-06-27_en",
             "label": "EU official website"
@@ -892,7 +902,7 @@
           "answer": 1,
           "explanation": "Euro banknotes and coins entered circulation in 2002.",
           "imageLink": "assets/quiz-images/what-is-eu/q07.png",
-          "correctAnswerDetail": "The correct answer is \"2002\". The euro became a non-cash currency for financial markets in 1999, and euro banknotes and coins entered circulation on 1 January 2002. That launch was one of the largest currency transitions in modern economic history.",
+          "correctAnswerDetail": "The correct answer is \"2002\". The euro was used by banks and markets from 1999. Notes and coins arrived on 1 January 2002, when hundreds of millions of people switched currency at once.",
           "source": {
             "url": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-banknotes_en",
             "label": "EU official website"
@@ -907,9 +917,9 @@
             "Any country can join in one year"
           ],
           "answer": 1,
-          "explanation": "Candidate countries must meet accession criteria and be approved by all members.",
+          "explanation": "A candidate has to meet the entry criteria, and every member state has to agree.",
           "imageLink": "assets/quiz-images/what-is-eu/q08.png",
-          "correctAnswerDetail": "The correct answer is \"Membership requires meeting criteria and unanimous approval\". Since the Copenhagen criteria of 1993, candidate countries must satisfy political, economic, and legal standards. Accession then needs unanimous Council agreement, Parliament consent, and ratification by all member states.",
+          "correctAnswerDetail": "The correct answer is \"Membership requires meeting criteria and unanimous approval\". Since 1993 the Copenhagen criteria have set the political, economic and legal standards a candidate must meet. Joining then needs a unanimous vote in the Council, the consent of the European Parliament and ratification by every member state.",
           "source": {
             "url": "https://eur-lex.europa.eu/en/legal-content/glossary/accession-criteria-copenhagen-criteria.html",
             "label": "EU official website"
@@ -924,9 +934,9 @@
             "A private economic club"
           ],
           "answer": 1,
-          "explanation": "The EU combines supranational institutions with member-state cooperation.",
+          "explanation": "The EU mixes shared European institutions with cooperation between national governments.",
           "imageLink": "assets/quiz-images/what-is-eu/q09.png",
-          "correctAnswerDetail": "The correct answer is \"An intergovernmental and supranational union\". The EU combines shared institutions with national governments, unlike a classic federation or a simple international organization. This hybrid model developed from the ECSC (1951), EEC (1957), and the EU framework established in 1993.",
+          "correctAnswerDetail": "The correct answer is \"An intergovernmental and supranational union\". Some decisions are taken by shared EU institutions and others by national governments working together, so the EU is neither a federal state nor an ordinary international organisation. This mix grew out of the ECSC (1951), the EEC (1957) and the EU set up in 1993.",
           "source": {
             "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/types-institutions-and-bodies_en",
             "label": "EU official website"
@@ -943,7 +953,7 @@
           "answer": 2,
           "explanation": "The United Kingdom withdrew from the EU on 31 January 2020.",
           "imageLink": "assets/quiz-images/what-is-eu/q10.png",
-          "correctAnswerDetail": "The correct answer is \"United Kingdom\". Following the 23 June 2016 referendum, the UK left the EU on 31 January 2020. A transition period lasted until 31 December 2020, after which EU law no longer applied in the UK in the same way as before.",
+          "correctAnswerDetail": "The correct answer is \"United Kingdom\". After the referendum of 23 June 2016, the UK left the EU on 31 January 2020. A transition period followed, and EU law stopped applying in the UK on 31 December 2020.",
           "source": {
             "url": "https://eur-lex.europa.eu/content/news/Brexit-UK-withdrawal-from-the-eu.html?locale=en",
             "label": "EU official website"
@@ -960,9 +970,9 @@
             "European Central Bank"
           ],
           "answer": 0,
-          "explanation": "The European Commission has the primary right of legislative initiative.",
+          "explanation": "The European Commission drafts almost all new EU laws.",
           "imageLink": "assets/quiz-images/how-eu-works/q01.png",
-          "correctAnswerDetail": "The correct answer is \"European Commission\". The Commission has the main right of legislative initiative in the EU framework, a role rooted in the original Communities and confirmed by current treaties. This design was intended from the 1950s to promote common European interests beyond national positions.",
+          "correctAnswerDetail": "The correct answer is \"European Commission\". The Commission has had the right to propose laws since the first European Communities, and today's treaties keep it that way. The idea was to have one body that drafts laws for the whole Union instead of for a single country.",
           "source": {
             "url": "https://commission.europa.eu/index_en",
             "label": "EU official website"
@@ -979,7 +989,7 @@
           "answer": 1,
           "explanation": "EU citizens elect Members of the European Parliament every five years.",
           "imageLink": "assets/quiz-images/how-eu-works/q02.png",
-          "correctAnswerDetail": "The correct answer is \"EU citizens\". Members of the European Parliament have been elected by direct universal suffrage since 1979, with elections every five years. This reform strengthened democratic legitimacy compared with the earlier system of nationally appointed delegates.",
+          "correctAnswerDetail": "The correct answer is \"EU citizens\". Citizens have voted directly for Members of the European Parliament since 1979, with elections every five years. Before that, national parliaments sent their own delegates.",
           "source": {
             "url": "https://elections.europa.eu/en/how-elections-work/",
             "label": "EU official website"
@@ -994,9 +1004,9 @@
             "Regional governments only"
           ],
           "answer": 2,
-          "explanation": "National ministers meet in different Council formations by policy area.",
+          "explanation": "Ministers from each national government meet in the Council, grouped by topic.",
           "imageLink": "assets/quiz-images/how-eu-works/q03.png",
-          "correctAnswerDetail": "The correct answer is \"National ministers of member states\". The Council of the EU is composed of national ministers depending on policy area and has existed since the early Community system from 1958. It is where national governments co-legislate and coordinate positions with the Parliament and Commission.",
+          "correctAnswerDetail": "The correct answer is \"National ministers of member states\". The Council of the EU brings together the national ministers for whatever topic is on the table, such as farming or finance. It has existed since 1958 and passes EU laws together with the Parliament.",
           "source": {
             "url": "https://www.consilium.europa.eu/en/council-eu/",
             "label": "EU official website"
@@ -1011,9 +1021,9 @@
             "Run EU courts"
           ],
           "answer": 1,
-          "explanation": "The European Council defines priorities and strategic direction.",
+          "explanation": "The European Council decides the EU's priorities and general direction.",
           "imageLink": "assets/quiz-images/how-eu-works/q04.png",
-          "correctAnswerDetail": "The correct answer is \"Set overall political direction\". The European Council gathers heads of state or government and defines strategic priorities. It began as regular summits in 1974 and became a formal EU institution under the Lisbon Treaty, in force from 2009.",
+          "correctAnswerDetail": "The correct answer is \"Set overall political direction\". The European Council is made up of the heads of state or government. Their meetings started as informal summits in 1974, and the Lisbon Treaty made the European Council an official EU institution in 2009.",
           "source": {
             "url": "https://www.consilium.europa.eu/en/european-council/",
             "label": "EU official website"
@@ -1028,9 +1038,9 @@
             "Committee of the Regions"
           ],
           "answer": 1,
-          "explanation": "The Court of Justice ensures EU law is interpreted and applied uniformly.",
+          "explanation": "The Court of Justice makes sure EU law means the same thing in every country.",
           "imageLink": "assets/quiz-images/how-eu-works/q05.png",
-          "correctAnswerDetail": "The correct answer is \"Court of Justice of the EU\". The Court system dates back to 1952 and ensures uniform interpretation of EU law in all member states. Through landmark case law and preliminary rulings, it has shaped principles such as primacy and direct effect over decades.",
+          "correctAnswerDetail": "The correct answer is \"Court of Justice of the EU\". The Court was set up in 1952. National judges can ask it how to read an EU law, and its rulings over the decades created principles such as the primacy of EU law over national law.",
           "source": {
             "url": "https://curia.europa.eu/site/jcms/d2_5093/en/la-corte-di-giustizia",
             "label": "EU official website"
@@ -1045,9 +1055,9 @@
             "By the ECB"
           ],
           "answer": 1,
-          "explanation": "The ordinary legislative procedure requires both Parliament and Council.",
+          "explanation": "Under the ordinary legislative procedure, Parliament and Council both have to agree.",
           "imageLink": "assets/quiz-images/how-eu-works/q06.png",
-          "correctAnswerDetail": "The correct answer is \"By Parliament and Council together\". The ordinary legislative procedure, expanded from earlier co-decision rules and consolidated by Lisbon (2009), makes these two institutions joint lawmakers. This balances citizen representation and member-state representation.",
+          "correctAnswerDetail": "The correct answer is \"By Parliament and Council together\". The ordinary legislative procedure grew out of the older co-decision rules and became the standard with the Lisbon Treaty in 2009. Parliament speaks for the citizens and the Council for the governments, and a law needs both.",
           "source": {
             "url": "https://commission.europa.eu/law/law-making-process/adopting-eu-law_en",
             "label": "EU official website"
@@ -1064,7 +1074,7 @@
           "answer": 1,
           "explanation": "The ECB sets monetary policy for the euro area.",
           "imageLink": "assets/quiz-images/how-eu-works/q07.png",
-          "correctAnswerDetail": "The correct answer is \"European Central Bank\". The ECB was established in 1998 in Frankfurt and has directed euro area monetary policy since the euro launch phase in 1999. Its core mandate is maintaining price stability across participating countries.",
+          "correctAnswerDetail": "The correct answer is \"European Central Bank\". The ECB was founded in Frankfurt in 1998 and has run monetary policy for the euro countries since 1999. Its main job is keeping prices stable.",
           "source": {
             "url": "https://www.ecb.europa.eu/ecb/all-about-us/html/index.en.html",
             "label": "EU official website"
@@ -1079,9 +1089,9 @@
             "Only external aid"
           ],
           "answer": 1,
-          "explanation": "The budget supports multiple long-term policy areas and programs.",
+          "explanation": "The budget pays for several long-term policies and programmes.",
           "imageLink": "assets/quiz-images/how-eu-works/q08.png",
-          "correctAnswerDetail": "The correct answer is \"Agriculture, cohesion, research and programs\". EU budgets historically devote major resources to the Common Agricultural Policy (started in 1962) and regional cohesion instruments developed from the 1970s. More recent frameworks also prioritize research, digitalization, and green transition.",
+          "correctAnswerDetail": "The correct answer is \"Agriculture, cohesion, research and programs\". For decades the biggest shares have gone to the Common Agricultural Policy, started in 1962, and to regional funds built up from the 1970s. Recent budgets also put more money into research, digital projects and the green transition.",
           "source": {
             "url": "https://www.consilium.europa.eu/en/policies/eu-annual-budget/",
             "label": "EU official website"
@@ -1096,9 +1106,9 @@
             "Only courts can decide policy"
           ],
           "answer": 1,
-          "explanation": "Subsidiarity means acting at EU level only when more effective than national/local action.",
+          "explanation": "The EU acts only when it can do a better job than national or local governments.",
           "imageLink": "assets/quiz-images/how-eu-works/q09.png",
-          "correctAnswerDetail": "The correct answer is \"Decisions should be taken as closely as possible to citizens\". The subsidiarity principle was formalized in the Maastricht era (1993) and further clarified in treaty protocols. It means the EU should act only when objectives cannot be sufficiently achieved at national, regional, or local level.",
+          "correctAnswerDetail": "The correct answer is \"Decisions should be taken as closely as possible to citizens\". Subsidiarity entered the treaties at Maastricht in 1993, and later protocols spelled it out. The EU steps in only when a goal can't be reached well enough at national, regional or local level.",
           "source": {
             "url": "https://www.europarl.europa.eu/factsheets/en/sheet/7/il-principio-di-sussidiarieta",
             "label": "EU official website"
@@ -1115,7 +1125,7 @@
           "answer": 0,
           "explanation": "The European Court of Auditors audits EU finances.",
           "imageLink": "assets/quiz-images/how-eu-works/q10.png",
-          "correctAnswerDetail": "The correct answer is \"European Court of Auditors\". Created in 1975 and operating from 1977, this institution audits EU finances and checks legality, regularity, and sound management of spending. It later became a full EU institution under the Maastricht Treaty framework.",
+          "correctAnswerDetail": "The correct answer is \"European Court of Auditors\". The Court of Auditors was created in 1975 and started work in 1977. It checks that EU money is spent legally and well, and the Maastricht Treaty made it a full EU institution.",
           "source": {
             "url": "https://www.eca.europa.eu/en",
             "label": "EU official website"
@@ -1132,9 +1142,9 @@
             "Council of Europe"
           ],
           "answer": 1,
-          "explanation": "The Schengen Area removed many internal border checks.",
+          "explanation": "The Schengen Area removed most checks at the borders between its members.",
           "imageLink": "assets/quiz-images/eu-daily-life/q01.png",
-          "correctAnswerDetail": "The correct answer is \"Schengen Area\". The Schengen Agreement was signed in 1985, implemented through the 1990 Convention, and began practical border-free operation in 1995. It was integrated into EU law by the Amsterdam Treaty, in force from 1999.",
+          "correctAnswerDetail": "The correct answer is \"Schengen Area\". The Schengen Agreement was signed in 1985 and the convention putting it into practice in 1990. Border checks between the first members ended in 1995, and the Amsterdam Treaty made Schengen part of EU law in 1999.",
           "source": {
             "url": "https://www.consilium.europa.eu/en/policies/schengen-area/",
             "label": "EU official website"
@@ -1149,9 +1159,9 @@
             "InvestEU"
           ],
           "answer": 1,
-          "explanation": "Erasmus+ funds education, training and youth mobility.",
+          "explanation": "Erasmus+ pays for study, training and youth exchanges abroad.",
           "imageLink": "assets/quiz-images/eu-daily-life/q02.png",
-          "correctAnswerDetail": "The correct answer is \"Erasmus+\". Erasmus began in 1987 and became one of the EU's most recognized mobility initiatives. Erasmus+ consolidated and expanded programs in 2014, and the 2021-2027 cycle further increased participation and funding.",
+          "correctAnswerDetail": "The correct answer is \"Erasmus+\". Erasmus started in 1987 and became one of the best-known EU programmes. In 2014 it merged with other schemes as Erasmus+, and the 2021-2027 programme has more money and more places.",
           "source": {
             "url": "https://erasmus-plus.ec.europa.eu/",
             "label": "EU official website"
@@ -1166,9 +1176,9 @@
             "Guaranteed cashback"
           ],
           "answer": 2,
-          "explanation": "EU law provides a 14-day cooling-off period for many distance purchases.",
+          "explanation": "For most things you buy online, EU law gives you 14 days to change your mind.",
           "imageLink": "assets/quiz-images/eu-daily-life/q03.png",
-          "correctAnswerDetail": "The correct answer is \"14-day withdrawal right\". This right is rooted in EU consumer law and standardized by the Consumer Rights Directive (2011/83/EU), broadly applied from 2014. It allows consumers to reconsider many distance and online contracts without giving a reason.",
+          "correctAnswerDetail": "The correct answer is \"14-day withdrawal right\". The Consumer Rights Directive (2011/83/EU) set the same rule across the EU, and it has applied in most countries since 2014. You can cancel most online and distance purchases within 14 days without giving a reason.",
           "source": {
             "url": "https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm",
             "label": "EU official website"
@@ -1183,9 +1193,9 @@
             "They apply only outside capitals"
           ],
           "answer": 1,
-          "explanation": "Roam-like-at-home rules reduced/removed roaming surcharges in the EU.",
+          "explanation": "Under Roam Like at Home, most plans no longer charge extra for using your phone in another EU country.",
           "imageLink": "assets/quiz-images/eu-daily-life/q04.png",
-          "correctAnswerDetail": "The correct answer is \"They were abolished for most plans\". The EU's \"Roam Like at Home\" rules took effect on 15 June 2017, ending most extra roaming charges inside the EU. The framework was later renewed and extended to keep cross-border mobile use predictable for citizens.",
+          "correctAnswerDetail": "The correct answer is \"They were abolished for most plans\". The Roam Like at Home rules started on 15 June 2017 and ended most roaming charges inside the EU. They have since been renewed, so using your phone abroad in the EU costs what it costs at home.",
           "source": {
             "url": "https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/index_en.htm",
             "label": "EU official website"
@@ -1200,9 +1210,9 @@
             "No need for any registration"
           ],
           "answer": 0,
-          "explanation": "EU citizens have mobility rights, with conditions defined by national and EU rules.",
+          "explanation": "EU citizens can move to another EU country to work, under conditions set by EU and national rules.",
           "imageLink": "assets/quiz-images/eu-daily-life/q05.png",
-          "correctAnswerDetail": "The correct answer is \"Right to work and reside under EU rules\". Free movement of workers has deep roots in the Treaty of Rome (1957) and was strengthened through EU citizenship introduced by Maastricht in 1993. It allows many citizens to live and work across member states with fewer legal barriers.",
+          "correctAnswerDetail": "The correct answer is \"Right to work and reside under EU rules\". Free movement of workers goes back to the Treaty of Rome in 1957. EU citizenship, introduced at Maastricht in 1993, extended it, so most citizens can live and work in another member state with little paperwork.",
           "source": {
             "url": "https://europa.eu/youreurope/business/human-resources/cross-border-posted-workers/posting-staff-abroad/index_en.htm",
             "label": "EU official website"
@@ -1217,9 +1227,9 @@
             "Makes wages equal everywhere"
           ],
           "answer": 1,
-          "explanation": "A common currency simplifies payments and travel in euro area countries.",
+          "explanation": "With one currency, paying and travelling in the euro countries is simpler.",
           "imageLink": "assets/quiz-images/eu-daily-life/q06.png",
-          "correctAnswerDetail": "The correct answer is \"Removes currency exchange costs inside the euro area\". The euro started in accounting form in 1999 and as cash in 2002, reducing conversion costs and exchange uncertainty for households, travelers, and businesses in euro countries.",
+          "correctAnswerDetail": "The correct answer is \"Removes currency exchange costs inside the euro area\". The euro was used for accounting from 1999 and as cash from 2002. Since then, people and businesses in euro countries don't pay to change money or worry about exchange rates when they deal with each other.",
           "source": {
             "url": "https://commission.europa.eu/funding-tenders/procedures-guidelines-tenders/information-contractors-and-beneficiaries/exchange-rate-inforeuro_en",
             "label": "EU official website"
@@ -1234,9 +1244,9 @@
             "Airport slots"
           ],
           "answer": 1,
-          "explanation": "GDPR establishes rules on how personal data is processed and protected.",
+          "explanation": "The GDPR sets the rules for how personal data is collected, used and protected.",
           "imageLink": "assets/quiz-images/eu-daily-life/q07.png",
-          "correctAnswerDetail": "The correct answer is \"Personal data and privacy\". GDPR (Regulation (EU) 2016/679) was adopted in 2016 and became applicable on 25 May 2018. It modernized privacy protections, strengthened user rights, and set a widely copied global benchmark for data governance.",
+          "correctAnswerDetail": "The correct answer is \"Personal data and privacy\". The GDPR (Regulation (EU) 2016/679) was adopted in 2016 and has applied since 25 May 2018. It gave people more control over their data, and many countries outside the EU have copied it.",
           "source": {
             "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
             "label": "EU official website"
@@ -1251,9 +1261,9 @@
             "Automatic free housing"
           ],
           "answer": 1,
-          "explanation": "EU coordination helps preserve social security rights when moving between countries.",
+          "explanation": "EU coordination rules help you keep your social security rights when you move to another country.",
           "imageLink": "assets/quiz-images/eu-daily-life/q08.png",
-          "correctAnswerDetail": "The correct answer is \"Portability/coordination of social security rights\". EU coordination rules (notably Regulations 883/2004 and 987/2009) help people who move across borders avoid losing pension, healthcare, or family-benefit entitlements. The system coordinates national schemes rather than replacing them.",
+          "correctAnswerDetail": "The correct answer is \"Portability/coordination of social security rights\". Regulations 883/2004 and 987/2009 make sure people who move between countries don't lose their pension, healthcare or family benefits. Each country keeps its own system, and the EU rules link them.",
           "source": {
             "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination_en",
             "label": "EU official website"
@@ -1268,9 +1278,9 @@
             "Covers only dental care"
           ],
           "answer": 1,
-          "explanation": "EHIC supports access to medically necessary public healthcare during temporary stays.",
+          "explanation": "The EHIC gets you the public healthcare you need during a temporary stay abroad.",
           "imageLink": "assets/quiz-images/eu-daily-life/q09.png",
-          "correctAnswerDetail": "The correct answer is \"Access to necessary public healthcare during temporary stays\". The European Health Insurance Card (EHIC) was introduced in 2004, replacing older paper forms in many cases. It helps insured people obtain medically necessary treatment during temporary stays under local public-system conditions.",
+          "correctAnswerDetail": "The correct answer is \"Access to necessary public healthcare during temporary stays\". The European Health Insurance Card arrived in 2004 and replaced several older paper forms. If you fall ill on a trip, it gets you necessary treatment in the local public system on the same terms as residents.",
           "source": {
             "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_en",
             "label": "EU official website"
@@ -1285,9 +1295,9 @@
             "By removing all labels"
           ],
           "answer": 1,
-          "explanation": "Common standards improve safety, comparability and trust across the single market.",
+          "explanation": "Shared standards make products safer and easier to compare across the single market.",
           "imageLink": "assets/quiz-images/eu-daily-life/q10.png",
-          "correctAnswerDetail": "The correct answer is \"By setting common safety and quality standards\". EU harmonization work accelerated with the single market project and the \"New Approach\" era from the mid-1980s. Common rules and conformity systems, including CE-related frameworks, aim to improve product safety and trust across borders.",
+          "correctAnswerDetail": "The correct answer is \"By setting common safety and quality standards\". Common product rules took off with the single market and the New Approach of the mid-1980s. Shared safety requirements and checks, such as the CE marking, mean a product sold in one country meets the same standards everywhere in the EU.",
           "source": {
             "url": "https://commission.europa.eu/topics/business-and-industry/doing-business-eu/eu-product-safety-and-labelling/eu-product-requirements_en",
             "label": "EU official website"
@@ -1306,7 +1316,7 @@
           "answer": 1,
           "explanation": "The Green Deal aims for climate neutrality by 2050.",
           "imageLink": "assets/quiz-images/eu-agenda/q01.png",
-          "correctAnswerDetail": "The correct answer is \"Make the EU climate-neutral by 2050\". The European Green Deal was launched in December 2019, and the European Climate Law (2021) made the 2050 climate-neutrality objective legally binding. It also set an interim emissions-reduction target for 2030.",
+          "correctAnswerDetail": "The correct answer is \"Make the EU climate-neutral by 2050\". The European Green Deal was launched in December 2019. The European Climate Law of 2021 made the 2050 target binding and added a goal for cutting emissions by 2030.",
           "source": {
             "url": "https://commission.europa.eu/strategy-and-policy/priorities-2019-2024/european-green-deal_en",
             "label": "EU official website"
@@ -1321,9 +1331,9 @@
             "Copernicus only"
           ],
           "answer": 1,
-          "explanation": "Horizon Europe is the EU flagship R&I funding program.",
+          "explanation": "Horizon Europe is the EU's main research and innovation programme.",
           "imageLink": "assets/quiz-images/eu-agenda/q02.png",
-          "correctAnswerDetail": "The correct answer is \"Horizon Europe\". Horizon Europe is the EU's flagship research and innovation program for 2021-2027, succeeding Horizon 2020 (2014-2020). It funds science, technology, and mission-oriented projects across universities, companies, and public bodies.",
+          "correctAnswerDetail": "The correct answer is \"Horizon Europe\". Horizon Europe runs from 2021 to 2027 and follows Horizon 2020 (2014-2020). It funds research and new technology at universities, companies and public bodies.",
           "source": {
             "url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en?prefLang=en",
             "label": "EU official website"
@@ -1338,9 +1348,9 @@
             "Removing cybersecurity laws"
           ],
           "answer": 1,
-          "explanation": "The digital strategy spans connectivity, skills, security and fair digital markets.",
+          "explanation": "The digital strategy covers connections, skills, security and fair online markets.",
           "imageLink": "assets/quiz-images/eu-agenda/q03.png",
-          "correctAnswerDetail": "The correct answer is \"Digital skills, infrastructure, rights and competitiveness\". The EU digital agenda combines long-term targets under the Digital Decade policy with major regulatory packages such as the DSA and DMA adopted in 2022. It aims to align innovation, market fairness, and citizen protection.",
+          "correctAnswerDetail": "The correct answer is \"Digital skills, infrastructure, rights and competitiveness\". The Digital Decade programme sets targets for 2030, and two laws adopted in 2022, the DSA and the DMA, set rules for large online platforms. Together they try to keep innovation going while protecting users and fair competition.",
           "source": {
             "url": "https://eur-lex.europa.eu/en/legal-content/summary/digital-agenda-for-europe.html",
             "label": "EU official website"
@@ -1355,9 +1365,9 @@
             "Close tech factories"
           ],
           "answer": 1,
-          "explanation": "The Chips Act supports semiconductor resilience and production in Europe.",
+          "explanation": "The Chips Act aims to make more semiconductors in Europe and rely less on other regions.",
           "imageLink": "assets/quiz-images/eu-agenda/q04.png",
-          "correctAnswerDetail": "The correct answer is \"Strengthen semiconductor capacity in Europe\". The EU Chips Act entered into force in 2023 and was designed to reduce strategic dependency in critical technologies. A key objective is to boost Europe's semiconductor ecosystem and resilience by 2030.",
+          "correctAnswerDetail": "The correct answer is \"Strengthen semiconductor capacity in Europe\". The EU Chips Act came into force in 2023. Europe depends on other regions for most of its chips, and the act aims to grow production and research in Europe by 2030.",
           "source": {
             "url": "https://digital-strategy.ec.europa.eu/en/policies/european-chips-act",
             "label": "EU official website"
@@ -1372,9 +1382,9 @@
             "Ending electricity grids"
           ],
           "answer": 1,
-          "explanation": "EU policy emphasizes secure supply diversification and the clean energy transition.",
+          "explanation": "EU energy policy is about secure supplies from more sources and a switch to clean energy.",
           "imageLink": "assets/quiz-images/eu-agenda/q05.png",
-          "correctAnswerDetail": "The correct answer is \"Diversification and clean transition\". Recent EU energy strategy combines security of supply and decarbonization, especially after the 2022 energy shock linked to Russia's war against Ukraine. Initiatives like REPowerEU accelerated diversification and renewable deployment.",
+          "correctAnswerDetail": "The correct answer is \"Diversification and clean transition\". Russia's war against Ukraine set off an energy crisis in 2022. Plans such as REPowerEU sped up the move to other suppliers and to renewable energy, while cutting emissions.",
           "source": {
             "url": "https://eur-lex.europa.eu/legal-content/en/TXT/?uri=LEGISSUM:energy",
             "label": "EU official website"
@@ -1389,9 +1399,9 @@
             "Ban SMEs from exports"
           ],
           "answer": 1,
-          "explanation": "The strategy seeks competitiveness, innovation and resilient value chains.",
+          "explanation": "The strategy aims to make European industry more competitive and less exposed to supply shocks.",
           "imageLink": "assets/quiz-images/eu-agenda/q06.png",
-          "correctAnswerDetail": "The correct answer is \"Improve competitiveness and strategic resilience\". The modern EU industrial strategy, updated in 2020 and 2021, supports green and digital transformation while reducing vulnerabilities in key value chains. It seeks stronger capacity in strategic sectors inside Europe.",
+          "correctAnswerDetail": "The correct answer is \"Improve competitiveness and strategic resilience\". The industrial strategy, updated in 2020 and 2021, supports factories going green and digital, and tries to cut dependence on a few foreign suppliers for important materials and parts.",
           "source": {
             "url": "https://www.consilium.europa.eu/en/policies/eu-industrial-policy/",
             "label": "EU official website"
@@ -1406,9 +1416,9 @@
             "Because cybersecurity replaced health policy"
           ],
           "answer": 0,
-          "explanation": "The EU prioritizes cybersecurity due to growing risks to services and critical systems.",
+          "explanation": "Cyber attacks on public services and important systems are growing, so the EU puts more effort into security.",
           "imageLink": "assets/quiz-images/eu-agenda/q07.png",
-          "correctAnswerDetail": "The correct answer is \"Because cyber threats to citizens and infrastructure are increasing\". EU cybersecurity policy has expanded through measures such as the NIS framework (2016) and NIS2 (adopted 2022). The goal is stronger protection of critical infrastructure, businesses, and public services.",
+          "correctAnswerDetail": "The correct answer is \"Because cyber threats to citizens and infrastructure are increasing\". The EU passed its first cybersecurity directive, NIS, in 2016 and replaced it with the broader NIS2 in 2022. The rules require energy, transport, health and other essential services to protect themselves and report attacks.",
           "source": {
             "url": "https://digital-strategy.ec.europa.eu/en/policies/cybersecurity-strategy",
             "label": "EU official website"
@@ -1423,9 +1433,9 @@
             "University enrollment"
           ],
           "answer": 1,
-          "explanation": "Cohesion policy supports less-developed regions and reduces inequalities.",
+          "explanation": "Cohesion policy helps poorer regions catch up.",
           "imageLink": "assets/quiz-images/eu-agenda/q08.png",
-          "correctAnswerDetail": "The correct answer is \"Regional disparities\". EU cohesion policy has long aimed to reduce economic and social gaps between regions, with major instruments evolving since the 1970s and 1980s. In the 2021-2027 period, cohesion funds remain central to balanced territorial development.",
+          "correctAnswerDetail": "The correct answer is \"Regional disparities\". Since the 1970s and 1980s the EU has used regional funds to narrow the economic and social gaps between regions. In 2021-2027 they are still one of the largest parts of the budget.",
           "source": {
             "url": "https://www.europarl.europa.eu/factsheets/en/sheet/93/coesione-economica-sociale-e-territoriale",
             "label": "EU official website"
@@ -1440,9 +1450,9 @@
             "Reduce vocational training"
           ],
           "answer": 1,
-          "explanation": "The EU supports employability through skills programs and labor-market measures.",
+          "explanation": "The EU helps young people get skills and find work.",
           "imageLink": "assets/quiz-images/eu-agenda/q09.png",
-          "correctAnswerDetail": "The correct answer is \"Promote skills and access to jobs\". Youth employment measures include the Youth Guarantee launched in 2013 and reinforced in 2020. EU funding and policy coordination support training, apprenticeships, and transition from education to work.",
+          "correctAnswerDetail": "The correct answer is \"Promote skills and access to jobs\". The Youth Guarantee was launched in 2013 and strengthened in 2020. EU money pays for training, apprenticeships and help moving from school to a first job.",
           "source": {
             "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/eu-employment-policies/youth-employment-support/youth-employment-initiative-yei_en",
             "label": "EU official website"
@@ -1457,9 +1467,9 @@
             "Trade isolation only"
           ],
           "answer": 1,
-          "explanation": "The EU uses multilateral cooperation, partnerships and common frameworks.",
+          "explanation": "The EU works with other countries through partnerships and shared rules.",
           "imageLink": "assets/quiz-images/eu-agenda/q10.png",
-          "correctAnswerDetail": "The correct answer is \"Cooperation through partnerships and common policies\". The EU addresses global challenges through coordinated trade, climate, development, and diplomatic tools. Recent initiatives, including Global Gateway (2021), illustrate a partnership-based external strategy.",
+          "correctAnswerDetail": "The correct answer is \"Cooperation through partnerships and common policies\". The EU combines trade, climate, development and diplomacy when it deals with global problems. Global Gateway, launched in 2021, funds roads, energy and digital links with partner countries.",
           "source": {
             "url": "https://www.eit.europa.eu/global-challenges",
             "label": "EU official website"
@@ -1471,8 +1481,8 @@
     "iconAlt": "Icon for {category}",
     "statsTotalAttempts": "Attempts",
     "statsAccuracy": "Accuracy",
-    "statsAccountSynced": "Account synced",
-    "statsLocalOnly": "Local only",
+    "statsAccountSynced": "Saved to your account",
+    "statsLocalOnly": "Saved on this device",
     "statsBestInCategory": "Best in category",
     "statsBestAttempt": "Best attempt",
     "back": "Back"

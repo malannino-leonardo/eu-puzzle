@@ -10,30 +10,30 @@
     "credits": "Crediti",
     "feedback": "Feedback",
     "github": "GitHub",
-    "quizMode": "Modalità Quiz",
+    "quizMode": "Quiz",
     "newMode": "Nuovo"
   },
   "settings": {
     "title": "Impostazioni",
-    "fontSize": "Dimensione Testo",
+    "fontSize": "Dimensione del testo",
     "small": "Piccolo",
     "medium": "Medio",
     "large": "Grande",
     "xlarge": "XL",
     "audio": "Audio",
-    "masterVolume": "Volume Generale",
-    "sfx": "Effetti Sonori",
+    "masterVolume": "Volume generale",
+    "sfx": "Effetti sonori",
     "music": "Musica",
-    "playMusic": "Riproduci Musica"
+    "playMusic": "Riproduci la musica"
   },
   "credits": {
     "title": "Crediti",
     "development": "Sviluppo",
-    "geoData": "Dati geografici",
+    "geoData": "Dati della mappa",
     "libraries": "Librerie",
-    "audioAssets": "Assets audio",
-    "topoJsonRole": "Elaborazione dati TopologicJSON",
-    "audioRole": "Assets audio (licenza CC0)"
+    "audioAssets": "Suoni e musica",
+    "topoJsonRole": "Converte i dati della mappa in TopoJSON",
+    "audioRole": "Suoni e musica (licenza CC0)"
   },
   "game": {
     "title": "Puzzle UE",
@@ -43,14 +43,14 @@
     "hint": "Suggerimento",
     "tutorial": "Tutorial",
     "settings": "Impostazioni",
-    "completed": "COMPLETATO!",
-    "completedMsg": "Hai ricostruito l'Unione Europea!",
+    "completed": "Puzzle completato",
+    "completedMsg": "Tutti i 27 paesi sono tornati al loro posto",
     "yourTime": "Il tuo tempo",
     "personalBests": "Migliori tempi personali",
     "exploreMap": "Esplora la mappa",
     "deviceWarning": {
       "title": "Dispositivo non supportato",
-      "description": "Questo gioco del puzzle è attualmente disponibile solo su tablet e computer."
+      "description": "Il puzzle ha bisogno di uno schermo più grande. Aprilo da un tablet o da un computer."
     },
     "difficulty": {
       "easy": "Facile",
@@ -63,125 +63,125 @@
     "capital": "Capitale",
     "population": "Popolazione",
     "area": "Superficie",
-    "fact": "Curiosità",
+    "fact": "Lo sapevi?",
     "connected": "Collegato",
     "notConnected": "Non collegato",
     "na": "N/D",
-    "notAvailable": "Informazioni non disponibili."
+    "notAvailable": "Ancora nessuna informazione su questo paese"
   },
   "popup": {
     "capital": "Capitale",
     "population": "Popolazione",
     "area": "Superficie",
-    "fact": "Curiosità",
+    "fact": "Lo sapevi?",
     "close": "Chiudi"
   },
   "confirm": {
-    "discardTitle": "Scartare i progressi?",
-    "discardMsg": "Hai già collegato {count} paesi. Sei sicuro di voler ricominciare?",
-    "tutorialTitle": "Scartare i progressi?",
-    "tutorialMsg": "Hai già collegato {count} paesi. Avviare il tutorial porterà al reset del gioco.",
-    "menuTitle": "Tornare al menu?",
-    "menuMsg": "Hai collegato {count} paesi. Tornare al menu farà perdere i tuoi progressi.",
+    "discardTitle": "Ricominciare da capo?",
+    "discardMsg": "Finora hai unito {count} paesi. Se ricominci, tutti i pezzi vengono rimescolati.",
+    "tutorialTitle": "Aprire il tutorial?",
+    "tutorialMsg": "Finora hai unito {count} paesi. Il tutorial avvia una nuova partita, quindi questa andrà persa.",
+    "menuTitle": "Uscire dalla partita?",
+    "menuMsg": "Finora hai unito {count} paesi. Se torni al menu, questa partita andrà persa.",
     "menuProceed": "Vai al menu",
-    "accountTitle": "Andare alla pagina account?",
-    "accountMsg": "Hai collegato {count} paesi. Andare alla pagina account farà perdere i tuoi progressi.",
-    "accountProceed": "Vai all'account",
-    "proceed": "Procedi e ricomincia",
-    "tutorialProceed": "Procedi al tutorial",
+    "accountTitle": "Uscire dalla partita?",
+    "accountMsg": "Finora hai unito {count} paesi. Se apri la pagina dell'account, questa partita andrà persa.",
+    "accountProceed": "Apri l'account",
+    "proceed": "Ricomincia",
+    "tutorialProceed": "Apri il tutorial",
     "cancel": "Annulla"
   },
   "welcome": {
-    "title": "Puzzle Unione Europea",
-    "subtitle": "Ricostruisci la mappa dell'UE collegando tutti i 27 paesi membri!",
-    "leftClick": "Trascina Pezzi",
-    "rightClick": "Panoramica",
+    "title": "Puzzle UE",
+    "subtitle": "I 27 stati membri sono sparsi sul tavolo. Rimetti insieme la mappa dell'Unione Europea.",
+    "leftClick": "Trascina un pezzo",
+    "rightClick": "Sposta la mappa",
     "scrollWheel": "Zoom",
     "skip": "Salta",
-    "start": "Inizia Tutorial"
+    "start": "Inizia il tutorial"
   },
   "tutorial": {
     "step": "Passo",
     "of": "di",
     "close": "Fine",
     "back": "Indietro",
-    "next": "Avanti →",
-    "startBtn": "Inizia!",
+    "next": "Avanti",
+    "startBtn": "Inizia a giocare",
     "welcome": {
-      "title": "Benvenuto!",
-      "text": "Sei qui per ricostruire la mappa dell'Unione Europea. I 27 paesi sono sparsi ed il tuo obiettivo è rimetterli al loro posto! Questo tutorial ti guiderà passo dopo passo."
+      "title": "Benvenuto",
+      "text": "Il tuo compito è ricostruire la mappa dell'Unione Europea. I 27 paesi sono sparsi sullo schermo e devi rimettere ognuno al suo posto. Questo breve tutorial ti mostra come si fa."
     },
     "board": {
-      "title": "L'Area di Gioco",
-      "text": "Questa è l'area di gioco. I pezzi del puzzle sono sparpagliati qui intorno. A seconda della difficoltà, dovrai trascinarli al loro posto o unirli tra loro."
+      "title": "Il tavolo di gioco",
+      "text": "Qui si gioca. All'inizio i pezzi sono sparsi su tutto il tavolo. A seconda della difficoltà, li appoggi sulla loro sagoma oppure unisci tra loro i paesi confinanti."
     },
     "snapEasy": {
-      "title": "Trascina sulla Sagoma",
-      "text": "Trascina la Francia sulla sua sagoma corrispondente nella plancia. Il pezzo si aggancerà automaticamente quando sarai abbastanza vicino!"
+      "title": "Appoggialo sulla sagoma",
+      "text": "Trascina la Francia sulla sua sagoma. Quando è abbastanza vicina, si incastra da sola."
     },
     "snapMedium": {
-      "title": "Aggancia i Confini",
-      "text": "Aggancia la Francia alla Germania. Avvicina i due paesi finché non si uniscono automaticamente. Frecce dorate ti mostreranno la direzione!"
+      "title": "Unisci i confini",
+      "text": "Avvicina la Francia alla Germania. Quando il confine comune combacia, i due pezzi si uniscono. Le frecce dorate indicano la direzione."
     },
     "rotateHard": {
-      "title": "Ruota e Aggancia",
-      "text": "In modalità difficile i pezzi sono ruotati. Fai clic destro o usa la rotellina sulla Francia per ruotarla finché non è dritta, poi agganciala alla Germania!"
+      "title": "Gira, poi unisci",
+      "text": "In modalità difficile ogni pezzo parte girato. Fai clic destro sulla Francia, o usa la rotellina sopra di lei, finché non è dritta, poi uniscila alla Germania."
     },
     "info": {
-      "title": "Le Info e le Curiosità",
-      "text": "Ora che hai piazzato il pezzo, clicca sul segnaposto per scoprire informazioni reali e curiosità! Nota bene: quando collegherai altri paesi, questa scheda si aprirà automaticamente!"
+      "title": "Le schede dei paesi",
+      "text": "Clicca sul segnaposto per leggere capitale, popolazione e una curiosità sul paese. D'ora in poi la scheda si apre da sola ogni volta che unisci un paese."
     },
     "progress": {
-      "title": "Barra di Progresso",
-      "text": "Qui vedi quanti paesi hai già collegato. L'obiettivo è portare il contatore a 27 su 27!"
+      "title": "I tuoi progressi",
+      "text": "Questo contatore mostra quanti paesi hai unito. Hai finito quando segna 27 su 27."
     },
     "settings": {
       "title": "Impostazioni",
-      "text": "Dal pulsante Impostazioni puoi regolare il volume della musica e degli effetti sonori, e modificare la dimensione del testo per una migliore leggibilità."
+      "text": "Nelle impostazioni puoi regolare il volume della musica e degli effetti sonori, e ingrandire il testo se lo leggi a fatica."
     },
     "reopen": {
-      "title": "Riapri il Tutorial",
-      "text": "Hai dubbi durante il gioco? Premi il pulsante 'Tutorial' in cima alla pagina per riaprire questa guida in qualsiasi momento!"
+      "title": "Riapri il tutorial",
+      "text": "Se non ricordi come funziona qualcosa, premi Tutorial in cima alla pagina per rivedere questa guida."
     },
     "hint": {
       "title": "Suggerimento",
-      "text": "Sei bloccato? Questo pulsante evidenzia il paese più piccolo ancora non collegato. Usalo con parsimonia per non perdere il gusto della sfida!"
+      "text": "Ti sei bloccato? Questo pulsante indica il paese più piccolo che non hai ancora unito. Meglio non abusarne."
     },
     "reset": {
       "title": "Ricomincia",
-      "text": "Se vuoi ricominciare da capo, usa il pulsante Reset. Tutti i pezzi vengono rimescolati e puoi provare di nuovo a tuo piacimento!"
+      "text": "Reset rimescola tutti i pezzi, così puoi ripartire da zero."
     },
     "ready": {
-      "title": "Sei Pronto!",
-      "text": "Ora sai tutto quello che ti serve. Buona fortuna nel ricostruire l'Unione Europea! Ricorda: puoi sempre riaprire questo tutorial dal pulsante in alto. Puoi farcela!"
+      "title": "È tutto",
+      "text": "Ora sai come si gioca. Se ti serve di nuovo questa guida, la trovi sotto il pulsante Tutorial in alto. Buona fortuna."
     }
   },
   "loading": {
-    "map": "Caricamento mappa..."
+    "map": "Caricamento della mappa…"
   },
   "error": {
-    "loadGame": "Errore nel caricamento del gioco. Ricarica la pagina."
+    "loadGame": "Il gioco non si è caricato. Ricarica la pagina per riprovare."
   },
   "cluster": {
     "label": "{names} e altri {count} paesi"
   },
   "difficulty": {
     "title": "Scegli la difficoltà",
-    "subtitle": "Seleziona il livello prima di iniziare",
+    "subtitle": "Scegli un livello prima di iniziare",
     "recommended": "Consigliato",
     "easy": "Facile",
-    "easyDesc": "Contorni guida + area di aggancio ampia",
-    "easyF1": "✓ Sagome dei paesi visibili",
-    "easyF2": "✓ Aggancio facilitato",
+    "easyDesc": "Sagome sul tavolo, i pezzi si agganciano anche da lontano",
+    "easyF1": "Sagome dei paesi visibili",
+    "easyF2": "I pezzi si agganciano da lontano",
     "medium": "Medio",
-    "mediumDesc": "Nessuna guida, aggancio standard",
-    "medF1": "✓ Tavola vuota",
-    "medF2": "✓ Aggancio normale",
+    "mediumDesc": "Niente sagome, aggancio normale",
+    "medF1": "Tavolo vuoto",
+    "medF2": "Aggancio normale",
     "hard": "Difficile",
-    "hardDesc": "Pezzi ruotati, aggancio preciso",
-    "hardF1": "✓ Pezzi inizialmente ruotati",
-    "hardF2": "✓ Click destro = ruota 90°",
-    "hardF3": "✓ Aggancio ridotto"
+    "hardDesc": "Pezzi girati, aggancio preciso",
+    "hardF1": "Ogni pezzo parte girato",
+    "hardF2": "Il clic destro gira un pezzo di 90°",
+    "hardF3": "Devi posizionare i pezzi con precisione"
   },
   "langSelector": {
     "label": "Lingua"
@@ -191,95 +191,105 @@
   },
   "stats": {
     "title": "Statistiche",
-    "localRecords": "Record Personali",
-    "globalLeaderboard": "Classifica Globale",
-    "personalBests": "Migliori Tempi Personali",
-    "submitScore": "Invia Punteggio",
+    "localRecords": "I tuoi record",
+    "globalLeaderboard": "Classifica",
+    "personalBests": "I tuoi tempi migliori",
+    "submitScore": "Invia il tempo",
     "asUser": "come {name}",
-    "viewLeaderboard": "Vedi Classifica",
+    "viewLeaderboard": "Vedi la classifica",
     "submitting": "Invio…",
-    "submitted": "Record salvato!",
-    "submittedWithRank": "Record salvato! Ora sei #{rank} in classifica.",
-    "notImproved": "Nessun miglioramento questa volta.",
-    "notImprovedWithRank": "Nessun miglioramento questa volta. Al momento sei #{rank}.",
-    "submitError": "Invio fallito",
-    "dbUnavailable": "Il database non è al momento disponibile. Riprova più tardi.",
-    "noEntries": "Nessun risultato ancora. Sii il primo!",
+    "submitted": "Tempo salvato",
+    "submittedWithRank": "Tempo salvato. Sei #{rank} in classifica.",
+    "notImproved": "Questa volta non hai battuto il tuo record",
+    "notImprovedWithRank": "Questa volta non hai battuto il tuo record. Resti #{rank}.",
+    "submitError": "Non è stato possibile inviare il tempo",
+    "dbUnavailable": "Il database di questo progetto è attualmente in pausa per inattività, quindi account e classifica non sono disponibili.",
+    "noEntries": "Ancora nessun tempo. Completa un puzzle per segnare il primo.",
     "colPlayer": "Giocatore",
     "colCountry": "Paese",
     "colTime": "Tempo",
     "colDate": "Data",
     "showMore": "Mostra altro",
     "loading": "Caricamento…",
-    "notConfigured": "La classifica globale non è configurata.",
-    "notConfiguredHint": "Vedi supabase_config.txt per le istruzioni di configurazione.",
+    "notConfigured": "Il database è in pausa",
+    "notConfiguredHint": "Il database di questo progetto è attualmente in pausa per inattività, quindi account e classifica non sono disponibili.",
     "backAriaLabel": "Torna al menu principale"
   },
   "auth": {
-    "signInHint": "Accedi per salvare il tuo record nel tuo account.",
-    "signInForRecord": "Accedi per salvare sull'account",
-    "sendMagicLink": "Invia Magic Link",
+    "signInHint": "Accedi per tenere questo tempo nel tuo account.",
+    "signInForRecord": "Accedi per salvarlo",
+    "sendMagicLink": "Inviami il link di accesso",
     "sending": "Invio…",
-    "magicLinkRateLimit": "Troppi tentativi di accesso. Attendi un minuto e riprova.",
-    "magicLinkTemporaryError": "Il servizio di login è temporaneamente non disponibile. Riprova tra poco.",
-    "magicLinkGenericError": "Impossibile inviare il magic link in questo momento. Riprova.",
-    "linkSent": "Controlla la tua email — clicca il magic link per accedere!",
-    "enterEmail": "Inserisci la tua email",
-    "emailPlaceholder": "tua@email.com",
+    "magicLinkRateLimit": "Troppi tentativi di accesso. Aspetta un minuto e riprova.",
+    "magicLinkTemporaryError": "L'accesso non è disponibile: il database di questo progetto è attualmente in pausa per inattività.",
+    "magicLinkGenericError": "Non è stato possibile inviare il link di accesso. Riprova.",
+    "linkSent": "Controlla la posta e apri il link per accedere.",
+    "enterEmail": "La tua email",
+    "emailPlaceholder": "tu@esempio.it",
     "guestNote": "Stai giocando come {name}",
     "loggedInAs": "Connesso come",
-    "setUsernameHint": "Imposta un nome utente per apparire in classifica.",
-    "setUsername": "Imposta Username",
-    "editProfile": "Modifica Profilo",
-    "signOut": "Disconnetti",
+    "setUsernameHint": "Scegli un nome utente per comparire in classifica.",
+    "setUsername": "Scegli un nome utente",
+    "editProfile": "Modifica il profilo",
+    "signOut": "Esci",
     "setupTitle": "Configura il tuo profilo",
-    "setupDesc": "Scegli un nome utente per apparire nella classifica globale.",
+    "setupDesc": "È il nome che gli altri giocatori vedono in classifica.",
     "usernameLabel": "Nome utente",
     "countryLabel": "Il tuo paese",
     "optional": "(facoltativo)",
     "usernamePlaceholder": "IlTuoNome",
     "countryPlaceholder": "es. Italia",
     "saveProfile": "Salva",
-    "saveAndSubmit": "Salva e Invia",
+    "saveAndSubmit": "Salva e invia",
     "saving": "Salvataggio…",
     "usernameRequired": "Inserisci un nome utente.",
-    "usernameTaken": "Questo nome utente è già in uso.",
+    "usernameTaken": "Questo nome utente è già preso.",
     "cancel": "Annulla",
-    "banner": "Accedi per salvare i tuoi record nel tuo account e apparire nella classifica globale.",
-    "bannerBtn": "Registrati / Accedi",
+    "banner": "Accedi per tenere i tuoi tempi nell'account e comparire in classifica.",
+    "bannerBtn": "Accedi",
     "dismiss": "Chiudi",
     "loginTitle": "Accedi",
-    "loginSubtitle": "Nessuna password richiesta — ti invieremo un magic link via email.",
-    "backToGame": "Torna al Gioco",
-    "backToStats": "Torna alle Statistiche",
-    "linkSentTitle": "Controlla la tua posta!",
-    "linkSentDesc": "Clicca il magic link nell'email per accedere. Puoi chiudere questa scheda.",
-    "profileTitle": "Il Tuo Profilo",
+    "loginSubtitle": "Niente password. Ti mandiamo un link via email e aprendolo accedi.",
+    "backToGame": "Torna al gioco",
+    "backToStats": "Torna alle statistiche",
+    "linkSentTitle": "Controlla la posta",
+    "linkSentDesc": "Apri il link nell'email per accedere. Puoi chiudere questa scheda.",
+    "profileTitle": "Il tuo profilo",
     "accountPageTitle": "Account",
     "accountRequiresLogin": "Accedi per gestire il tuo account.",
-    "goToLogin": "Vai al Login",
+    "goToLogin": "Accedi",
     "deleteAccountTitle": "Elimina account",
-    "deleteAccountHint": "Questa azione rimuove definitivamente il profilo e i record in classifica.",
+    "deleteAccountHint": "Rimuove per sempre il tuo profilo e i tuoi tempi in classifica.",
     "deleteAccount": "Elimina account",
-    "deleteAccountWarn": "Questa azione è irreversibile. Sei sicuro?",
+    "deleteAccountWarn": "Non si può annullare. Vuoi eliminare l'account?",
     "deleteAccountConfirm": "Sì, elimina",
     "deleting": "Eliminazione…",
-    "deleteAccountFailed": "Impossibile eliminare l'account.",
+    "deleteAccountFailed": "Non è stato possibile eliminare l'account.",
     "deleteAccountDone": "Account eliminato."
   },
   "privacy": {
-    "title": "Informativa sulla Privacy",
-    "intro": "EU Puzzle memorizza solo i dati necessari per il funzionamento del gioco.",
-    "localTitle": "Dati salvati localmente (solo nel tuo browser)",
-    "localItems": "Impostazioni di gioco (volume, dimensione testo) · Migliori tempi per difficoltà · Preferenza lingua · Identità ospite (ID casuale + nome)",
-    "cloudTitle": "Dati inviati alla classifica globale (Supabase)",
-    "cloudItems": "Nome visualizzato (username o Guest_NNNN) · Miglior tempo · Difficoltà · Facoltativo: il tuo paese · Se loggato: il tuo indirizzo email",
-    "authTitle": "Autenticazione",
-    "authText": "L'accesso avviene tramite magic link di Supabase (OTP via email). La tua email è archiviata in modo sicuro da Supabase e non viene mai condivisa o venduta.",
+    "title": "Privacy",
+    "updated": "Ultimo aggiornamento: 11 dicembre 2026",
+    "intro": "EU Puzzle è un gioco educativo gratuito. Questa pagina spiega quali dati usa, perché, chi li tratta e quali diritti hai secondo il Regolamento generale sulla protezione dei dati dell'UE (GDPR).",
+    "controllerTitle": "Chi è responsabile",
+    "controllerText": "Il titolare del trattamento è Leonardo Malannino, proprietario del progetto EU Puzzle. Per domande o richieste sui tuoi dati, scrivi a leonardo.malannino@gmail.com.",
+    "localTitle": "Giocare senza account",
+    "localText": "Il gioco salva nella memoria locale del browser le impostazioni, la lingua, i tempi migliori, i risultati dei quiz, i tutorial già visti e un nome ospite con un ID casuale. Questi dati restano sul tuo dispositivo. EU Puzzle non usa cookie, statistiche di navigazione o pubblicità. La memoria locale serve solo alle funzioni che richiedi, quindi non serve il tuo consenso.",
+    "leaderboardTitle": "Classifica",
+    "leaderboardText": "Se invii un tempo, la classifica salva il nome visualizzato (il tuo nome utente o un nome Guest_NNNN), il tempo, la difficoltà, la data e il tuo paese se lo aggiungi. Per gli ospiti viene salvato anche l'ID casuale, così il tempo migliore può essere aggiornato. Nome, paese, tempo e data sono visibili a tutti in classifica. Inviare un tempo è una tua scelta, e questa scelta è la base giuridica (consenso, art. 6, par. 1, lett. a GDPR).",
+    "accountTitle": "Account",
+    "accountText": "L'account è facoltativo. Per crearlo indichi il tuo indirizzo email, usato solo per inviarti il link di accesso e per tenere i tuoi tempi e i risultati dei quiz nell'account. Puoi aggiungere anche un nome utente e un paese. Finché hai effettuato l'accesso, il browser conserva una sessione nella memoria locale. Questi dati servono a fornirti l'account che hai richiesto (art. 6, par. 1, lett. b GDPR). Non vengono mai venduti né usati per pubblicità.",
+    "providersTitle": "Chi altro tratta i dati",
+    "providersText": "Supabase conserva la classifica e gli account e invia le email di accesso, usando server nell'UE. Netlify ospita il sito e, come ogni servizio di hosting, tratta il tuo indirizzo IP per mostrarti le pagine. Alcune librerie di codice vengono caricate da jsDelivr, unpkg, d3js.org e cdnjs (Cloudflare), quindi il browser si collega anche a loro e ricevono il tuo indirizzo IP. Alcune di queste aziende hanno sede negli Stati Uniti. Ogni trasferimento fuori dall'UE si basa sulle garanzie previste dal GDPR, come l'EU-US Data Privacy Framework o le clausole contrattuali tipo.",
+    "retentionTitle": "Per quanto tempo",
+    "retentionText": "I dati nel browser restano finché non li cancelli. Tempi in classifica, profili e risultati dei quiz restano finché non elimini l'account o ne chiedi la rimozione. I fornitori di hosting e dei servizi conservano i registri tecnici per i periodi da loro stabiliti.",
+    "rightsTitle": "I tuoi diritti",
+    "rightsText": "Puoi chiedere di vedere, correggere, cancellare o esportare i tuoi dati, di limitarne l'uso o di opporti, e puoi ritirare il consenso in qualsiasi momento. Puoi anche presentare reclamo al <a href=\"https://www.garanteprivacy.it\" target=\"_blank\" rel=\"noopener noreferrer\">Garante per la protezione dei dati personali</a> o all'autorità del tuo paese. Nessuna decisione che ti riguarda viene presa in modo automatico.",
+    "childrenTitle": "Minori",
+    "childrenText": "Chiunque può giocare come ospite. Se hai meno di 14 anni, chiedi a un genitore o tutore prima di creare un account, come prevede la legge italiana.",
     "deleteTitle": "Eliminare i tuoi dati",
-    "deleteLocal": "Cancella il localStorage del tuo browser per rimuovere tutti i dati locali.",
-    "deleteCloud": "Accedi e usa la pagina Account per eliminare il tuo record dalla classifica.",
-    "contact": "Domande? Apri un'issue su GitHub."
+    "deleteLocal": "Per rimuovere tutto ciò che è salvato sul tuo dispositivo, cancella i dati di questo sito dalle impostazioni del browser.",
+    "deleteCloud": "Per rimuovere account, profilo, tempi in classifica e risultati dei quiz, accedi e usa Elimina account nella pagina Account. Per rimuovere un tempo inviato come ospite, chiedilo tramite il contatto indicato sopra."
   },
   "countries": {
     "100": {
@@ -288,13 +298,13 @@
       "facts": [
         "In Bulgaria scuotere la testa significa 'sì' e annuire significa 'no'.",
         "Il tesoro d'oro lavorato più antico del mondo è stato trovato a Varna.",
-        "Produce l'85% dell'olio di rose mondiale.",
+        "La Bulgaria produce l'85% dell'olio di rose del mondo.",
         "L'alfabeto cirillico ha origine qui.",
-        "Il batterio dello yogurt (Lactobacillus bulgaricus) si trova solo qui naturalmente.",
+        "Il batterio dello yogurt (Lactobacillus bulgaricus) in natura si trova solo qui.",
         "Plovdiv è una delle città più antiche d'Europa ancora abitate.",
         "La cornamusa (Gaida) è uno strumento nazionale.",
         "È l'unico paese europeo a non aver mai cambiato nome dal 681 d.C.",
-        "L'inventore del computer digitale John Atanasoff aveva origini bulgare.",
+        "John Atanasoff, pioniere del computer digitale, aveva origini bulgare.",
         "Quasi un terzo del paese è coperto da foreste."
       ]
     },
@@ -305,11 +315,11 @@
         "La cravatta moderna deriva dalla Croazia (dai soldati croati del XVII secolo).",
         "King's Landing di Game of Thrones è stato girato a Dubrovnik.",
         "Nikola Tesla è nato a Smiljan, in Croazia.",
-        "Ha 1.246 isole, isolotti e scogli.",
+        "La Croazia ha 1.246 tra isole, isolotti e scogli.",
         "La razza canina Dalmata prende il nome dalla regione della Dalmazia.",
-        "Ospita la città più piccola del mondo, Hum.",
+        "Qui si trova Hum, la città più piccola del mondo.",
         "La pietra dell'isola di Brač è stata usata per la Casa Bianca.",
-        "Ha la più ricca collezione di resti di Neanderthal al mondo.",
+        "Ha la collezione di resti di Neanderthal più ricca al mondo.",
         "Il siluro (torpedo) è stato inventato a Rijeka.",
         "A Zara c'è un organo marino che suona grazie alle onde."
       ]
@@ -318,16 +328,16 @@
       "name": "Cipro",
       "capital": "Nicosia",
       "facts": [
-        "Geograficamente in Asia, ma culturalmente e politicamente europea.",
+        "Cipro si trova in Asia, ma dal punto di vista culturale e politico fa parte dell'Europa.",
         "Si dice che la dea Afrodite sia nata qui.",
         "Il Commandaria è il vino più antico del mondo ancora in produzione.",
         "Nicosia è l'unica capitale divisa al mondo.",
-        "È famosa per il formaggio Halloumi.",
+        "Cipro è famosa per il formaggio halloumi.",
         "Ci sono più gatti che esseri umani sull'isola.",
-        "Gode di circa 340 giorni di sole all'anno.",
+        "A Cipro splende il sole circa 340 giorni all'anno.",
         "È la terza isola più grande del Mediterraneo.",
         "Il nome del rame (Cuprum) deriva da Cipro.",
-        "È famosa per una specie rara di pecora selvatica, il muflone."
+        "Sull'isola vive il muflone, una rara pecora selvatica."
       ]
     },
     "203": {
@@ -338,11 +348,11 @@
         "Praga è conosciuta come la città delle 100 guglie.",
         "Le lenti a contatto morbide sono state inventate da un chimico ceco.",
         "La parola 'Robot' è stata inventata dallo scrittore ceco Karel Čapek.",
-        "Il Castello di Praga è il più grande castello antico al mondo.",
-        "Le zollette di zucchero sono state inventate qui.",
-        "È famosa per il cristallo di Boemia.",
+        "Il Castello di Praga è il più grande complesso di castelli antichi al mondo.",
+        "Le zollette di zucchero sono state inventate in Cechia.",
+        "La Cechia è famosa per il cristallo di Boemia.",
         "L'Università Carlo è una delle più antiche d'Europa (1348).",
-        "Skoda è uno dei produttori di auto più antichi.",
+        "Škoda è uno dei produttori di auto più antichi.",
         "Il paese è quasi interamente circondato da montagne."
       ]
     },
@@ -353,9 +363,9 @@
         "La bandiera danese è la più antica al mondo ancora in uso (dal 1219).",
         "I LEGO sono stati inventati in Danimarca.",
         "Nessun punto del paese dista più di 52 km dal mare.",
-        "9 persone su 10 possiedono una bicicletta.",
-        "Il concetto di 'Hygge' (accoglienza/comfort) è nato qui.",
-        "Ha la monarchia più antica d'Europa.",
+        "In Danimarca 9 persone su 10 hanno una bicicletta.",
+        "Il concetto di 'hygge' (intimità e comfort) è nato qui.",
+        "La Danimarca ha la monarchia più antica d'Europa.",
         "Hans Christian Andersen (La Sirenetta) era danese.",
         "I giardini di Tivoli hanno ispirato Walt Disney.",
         "La Groenlandia è un territorio autonomo della Danimarca.",
@@ -366,14 +376,14 @@
       "name": "Estonia",
       "capital": "Tallinn",
       "facts": [
-        "È stato il primo paese a consentire il voto online.",
+        "L'Estonia è stata il primo paese a permettere il voto online.",
         "Skype è stato sviluppato da programmatori estoni.",
         "Il 50% del paese è coperto da foreste.",
         "Quasi tutti i servizi pubblici sono digitalizzati (e-Estonia).",
-        "Ha oltre 2.000 isole.",
+        "L'Estonia ha più di 2.000 isole.",
         "Il trasporto di mogli è uno sport popolare nato nella regione.",
         "I trasporti pubblici a Tallinn sono gratuiti per i residenti.",
-        "È uno dei paesi meno religiosi al mondo.",
+        "È uno dei paesi meno religiosi del mondo.",
         "Il tasso di alfabetizzazione è del 99,8%.",
         "Il Kiiking (altalena estrema) è uno sport inventato qui."
       ]
@@ -382,15 +392,15 @@
       "name": "Finlandia",
       "capital": "Helsinki",
       "facts": [
-        "Ci sono più saune che automobili (3,3 milioni di saune).",
+        "In Finlandia ci sono più saune che automobili (3,3 milioni di saune).",
         "Rovaniemi è la casa ufficiale di Babbo Natale.",
-        "È classificato come il paese più felice del mondo.",
-        "Hanno inventato la bomba Molotov.",
-        "Ospita i campionati mondiali di chitarra aerea.",
-        "È chiamata la terra dei 188.000 laghi.",
+        "La Finlandia è stata classificata come il paese più felice del mondo.",
+        "I finlandesi hanno inventato la bomba Molotov.",
+        "In Finlandia si tengono i campionati mondiali di air guitar.",
+        "La chiamano la terra dei 188.000 laghi.",
         "Ha il consumo di latte pro capite più alto al mondo.",
-        "Primo paese europeo a dare il voto alle donne (1906).",
-        "Angry Birds è stato creato qui.",
+        "È stata il primo paese europeo a dare il voto alle donne (1906).",
+        "Angry Birds è stato creato in Finlandia.",
         "In Lapponia si può vedere l'aurora boreale 200 notti all'anno."
       ]
     },
@@ -398,14 +408,14 @@
       "name": "Francia",
       "capital": "Parigi",
       "facts": [
-        "È il paese più visitato al mondo.",
-        "I fratelli Lumière hanno inventato il cinema qui.",
-        "Produce oltre 1.600 tipi di formaggio.",
+        "La Francia è il paese più visitato al mondo.",
+        "I fratelli Lumière hanno inventato il cinema in Francia.",
+        "In Francia si producono oltre 1.600 tipi di formaggio.",
         "Il Louvre è il museo d'arte più grande del mondo.",
         "Il francese è stato la lingua ufficiale dell'Inghilterra per 300 anni.",
         "La mongolfiera è stata inventata in Francia.",
-        "È legale sposare una persona deceduta (in casi speciali).",
-        "Ospita il Tour de France, la gara ciclistica più famosa.",
+        "In Francia, in casi particolari, è legale sposare una persona morta.",
+        "Qui si corre il Tour de France, la gara ciclistica più famosa.",
         "Lo Champagne può essere prodotto solo nella regione dello Champagne.",
         "Il sistema metrico è stato inventato durante la Rivoluzione Francese."
       ]
@@ -415,30 +425,30 @@
       "capital": "Berlino",
       "facts": [
         "Esistono oltre 1.500 tipi di salsicce tedesche.",
-        "È stato il primo paese ad adottare l'ora legale.",
-        "La tradizione dell'albero di Natale è nata qui.",
-        "Ci sono oltre 20.000 castelli.",
+        "La Germania è stata il primo paese ad adottare l'ora legale.",
+        "La tradizione dell'albero di Natale è nata in Germania.",
+        "In Germania ci sono più di 20.000 castelli.",
         "Berlino ha più ponti di Venezia.",
-        "È la più grande economia dell'Unione Europea.",
+        "È la prima economia dell'Unione Europea.",
         "Molti tratti delle Autobahn non hanno limiti di velocità.",
         "I raggi X sono stati scoperti dal tedesco Röntgen.",
         "La legge sulla purezza della birra risale al 1516.",
-        "La stampa a caratteri mobili è stata inventata da Gutenberg qui."
+        "Gutenberg ha inventato la stampa a caratteri mobili in Germania."
       ]
     },
     "300": {
       "name": "Grecia",
       "capital": "Atene",
       "facts": [
-        "Ha più musei archeologici di qualsiasi altro paese.",
-        "È la culla della democrazia.",
-        "I Giochi Olimpici sono nati qui.",
-        "Ha migliaia di isole, ma solo circa 200 sono abitate.",
+        "La Grecia ha più musei archeologici di qualsiasi altro paese.",
+        "La democrazia è nata in Grecia.",
+        "I Giochi Olimpici sono nati in Grecia.",
+        "La Grecia ha migliaia di isole, ma solo circa 200 sono abitate.",
         "Il voto è obbligatorio per legge per tutti i cittadini maggiorenni.",
         "La lingua greca è parlata da oltre 3.000 anni.",
         "L'80% del territorio è montuoso.",
         "Il formaggio Feta è un prodotto nazionale protetto.",
-        "Gode di sole per 250 giorni all'anno.",
+        "In Grecia c'è il sole 250 giorni all'anno.",
         "La parola 'alfabeto' deriva dalle prime due lettere greche (Alpha, Beta)."
       ]
     },
@@ -446,30 +456,30 @@
       "name": "Ungheria",
       "capital": "Budapest",
       "facts": [
-        "Ha vinto più medaglie d'oro olimpiche pro capite di chiunque altro (tra chi non ha mai ospitato i giochi).",
+        "Tra i paesi che non hanno mai ospitato le Olimpiadi, l'Ungheria è quello con più ori olimpici per abitante.",
         "Il Cubo di Rubik è stato inventato dall'ungherese Ernő Rubik.",
-        "Budapest ha il maggior numero di sorgenti termali al mondo per una capitale.",
-        "La lingua ungherese è unica e non indoeuropea.",
+        "Budapest è la capitale con più sorgenti termali al mondo.",
+        "L'ungherese è una lingua a sé, non indoeuropea.",
         "Il lago Balaton è il più grande dell'Europa centrale.",
-        "Ha la seconda metropolitana più antica d'Europa (dopo Londra).",
+        "L'Ungheria ha la seconda metropolitana più antica d'Europa, dopo Londra.",
         "La penna a sfera (biro) è stata inventata da un ungherese.",
-        "La Vitamina C è stata scoperta dallo scienziato ungherese Albert Szent-Györgyi.",
-        "Il Parlamento di Budapest è il terzo più grande al mondo.",
-        "La paprika è la spezia nazionale."
+        "La vitamina C è stata scoperta dallo scienziato ungherese Albert Szent-Györgyi.",
+        "Il Parlamento di Budapest è il terzo edificio parlamentare più grande del mondo.",
+        "La paprika è la spezia nazionale ungherese."
       ]
     },
     "372": {
       "name": "Irlanda",
       "capital": "Dublino",
       "facts": [
-        "L'arpa è il simbolo nazionale (unico paese ad avere uno strumento musicale).",
+        "L'arpa è il simbolo nazionale dell'Irlanda. Nessun altro paese ha uno strumento musicale come emblema.",
         "Halloween deriva dall'antica festa celtica di Samhain.",
-        "San Patrizio non era irlandese (era romano-britannico).",
-        "Il Titanic è stato costruito a Belfast (Irlanda del Nord/Isola d'Irlanda).",
+        "San Patrizio non era irlandese: era romano-britannico.",
+        "Il Titanic è stato costruito a Belfast, sull'isola d'Irlanda.",
         "La birreria Guinness ha un contratto di affitto di 9.000 anni.",
         "La Wild Atlantic Way è la strada costiera più lunga del mondo.",
         "Più persone di origine irlandese vivono all'estero che in Irlanda.",
-        "Ha vinto l'Eurovision Song Contest 7 volte.",
+        "L'Irlanda ha vinto l'Eurovision Song Contest 7 volte.",
         "Non ci sono serpenti in Irlanda.",
         "Le famiglie di Obama e Kennedy hanno origini irlandesi."
       ]
@@ -478,15 +488,15 @@
       "name": "Italia",
       "capital": "Roma",
       "facts": [
-        "Ha il maggior numero di siti UNESCO al mondo (61).",
-        "Ospita due stati indipendenti al suo interno (Vaticano e San Marino).",
+        "L'Italia ha più siti UNESCO di qualsiasi altro paese (61).",
+        "Dentro i confini italiani ci sono due stati indipendenti: il Vaticano e San Marino.",
         "La pizza moderna è nata a Napoli.",
         "L'Università di Bologna è la più antica d'Europa (1088).",
-        "Ogni anno 500.000 persone visitano il Papa.",
-        "Esiste una fontana che distribuisce vino gratuitamente 24/7 in Abruzzo.",
+        "Ogni anno 500.000 persone vanno a vedere il Papa.",
+        "In Abruzzo c'è una fontana che dà vino gratis a ogni ora del giorno.",
         "Gli italiani hanno inventato il pianoforte, il termometro e le batterie.",
         "Roma ha più di 2.700 anni di storia.",
-        "Ha tre vulcani attivi (Etna, Stromboli, Vesuvio).",
+        "L'Italia ha tre vulcani attivi: Etna, Stromboli e Vesuvio.",
         "Cristoforo Colombo era italiano."
       ]
     },
@@ -495,15 +505,15 @@
       "capital": "Riga",
       "facts": [
         "Riga ha la più grande collezione di edifici Art Nouveau al mondo.",
-        "È uno dei paesi più verdi, col 50% di foreste.",
-        "I jeans sono stati inventati dal sartore lettone Jacob Davis.",
-        "L'ambra è considerata la pietra preziosa nazionale.",
-        "Ha una delle velocità di internet più alte al mondo.",
+        "È uno dei paesi più verdi: il 50% è coperto da foreste.",
+        "I jeans sono stati inventati dal sarto lettone Jacob Davis.",
+        "L'ambra è considerata la pietra nazionale della Lettonia.",
+        "La Lettonia ha una delle connessioni internet più veloci al mondo.",
         "La cascata Ventas Rumba è la più larga d'Europa.",
         "Il mercato centrale di Riga si trova in vecchi hangar per Zeppelin.",
-        "Rivendica il primo albero di Natale della storia (1510).",
+        "La Lettonia sostiene di aver avuto il primo albero di Natale della storia (1510).",
         "L'hockey su ghiaccio è lo sport nazionale.",
-        "Ha una collezione di oltre 1,5 milioni di canzoni popolari."
+        "La Lettonia ha raccolto più di 1,5 milioni di canzoni popolari."
       ]
     },
     "440": {
@@ -511,30 +521,30 @@
       "capital": "Vilnius",
       "facts": [
         "Il lituano è la lingua indoeuropea più antica ancora parlata.",
-        "Il basket è considerato una seconda religione.",
+        "In Lituania il basket è quasi una seconda religione.",
         "Esiste un profumo ufficiale chiamato 'Scent of Lithuania'.",
-        "Il centro geografico dell'Europa si trova qui (secondo alcuni calcoli).",
+        "Secondo alcuni calcoli, il centro geografico dell'Europa si trova qui.",
         "La Collina delle Croci ospita oltre 100.000 croci.",
-        "Nel XIV secolo era il paese più grande d'Europa.",
-        "La cicogna è l'uccello nazionale e molto amata.",
+        "Nel XIV secolo la Lituania era il paese più grande d'Europa.",
+        "La cicogna bianca è l'uccello nazionale della Lituania.",
         "A Pasqua è 'Nonna Pasqua' a portare le uova, non il coniglio.",
-        "Il pane fritto con aglio è lo snack più popolare.",
-        "Ha una delle connessioni internet pubbliche più veloci."
+        "Il pane fritto all'aglio è lo spuntino più popolare.",
+        "La Lituania ha una delle connessioni internet pubbliche più veloci."
       ]
     },
     "442": {
       "name": "Lussemburgo",
       "capital": "Lussemburgo",
       "facts": [
-        "Ha il PIL pro capite più alto al mondo.",
-        "È il primo paese ad aver reso gratuiti tutti i trasporti pubblici.",
+        "Il Lussemburgo ha il PIL pro capite più alto del mondo.",
+        "È stato il primo paese a rendere gratuiti tutti i trasporti pubblici.",
         "È l'unico Granducato rimasto al mondo.",
         "Il motto nazionale è 'Vogliamo rimanere ciò che siamo'.",
         "Ha tre lingue ufficiali: francese, tedesco e lussemburghese.",
-        "Quasi il 50% della popolazione è straniera.",
+        "Quasi metà della popolazione è nata all'estero.",
         "La città di Lussemburgo è patrimonio UNESCO per le sue fortificazioni.",
-        "Skype ha la sua sede europea qui.",
-        "Il Primo Ministro Xavier Bettel è stato il primo leader gay dell'UE a sposarsi.",
+        "Skype ha la sua sede europea in Lussemburgo.",
+        "Il primo ministro Xavier Bettel è stato il primo leader dell'UE dichiaratamente gay a sposarsi durante il mandato.",
         "Il ristorante Chiggeri ha la carta dei vini più lunga del mondo."
       ]
     },
@@ -542,64 +552,64 @@
       "name": "Malta",
       "capital": "La Valletta",
       "facts": [
-        "La caccia primaverile è una tradizione controversa ma legale.",
-        "È stata set di film come Il Gladiatore, Troy e Game of Thrones.",
-        "Accoglie 3 volte più turisti dei suoi abitanti.",
-        "Si guida a sinistra (eredità britannica).",
+        "La caccia primaverile è una tradizione discussa, ma legale.",
+        "A Malta sono stati girati Il Gladiatore, Troy e Game of Thrones.",
+        "Ogni anno arrivano tre volte più turisti degli abitanti.",
+        "Si guida a sinistra, un'eredità britannica.",
         "L'isola di Comino ha solo 3 residenti permanenti.",
         "Il maltese è l'unica lingua semitica scritta in caratteri latini.",
         "Ha 365 chiese, una per ogni giorno dell'anno.",
         "La Valletta è una delle capitali più piccole d'Europa.",
-        "I suoi templi megalitici sono più antichi di Stonehenge.",
-        "La George Cross britannica è raffigurata sulla bandiera."
+        "I templi megalitici di Malta sono più antichi di Stonehenge.",
+        "La George Cross britannica compare sulla bandiera maltese."
       ]
     },
     "528": {
       "name": "Paesi Bassi",
       "capital": "Amsterdam",
       "facts": [
-        "Il 26% del paese si trova sotto il livello del mare.",
+        "Il 26% dei Paesi Bassi si trova sotto il livello del mare.",
         "Ci sono più biciclette (22 milioni) che abitanti (17 milioni).",
         "Gli uomini olandesi sono i più alti al mondo in media.",
         "Amsterdam è costruita su milioni di pali di legno.",
-        "Le carote sono arancioni in onore della Casa d'Orange.",
-        "È il più grande esportatore di fiori al mondo (tulipani).",
+        "Le carote sono arancioni in onore della casata d'Orange.",
+        "I Paesi Bassi sono il primo esportatore di fiori al mondo, soprattutto tulipani.",
         "L'aeroporto di Schiphol si trova a 4 metri sotto il livello del mare.",
-        "Gli olandesi amano la liquirizia salata (drop).",
-        "È la patria di grandi aziende come Philips e Shell.",
-        "L'inno nazionale (Wilhelmus) è il più antico del mondo."
+        "Gli olandesi adorano la liquirizia salata, che chiamano drop.",
+        "Philips e Shell sono nate qui.",
+        "Il Wilhelmus è l'inno nazionale più antico del mondo."
       ]
     },
     "616": {
       "name": "Polonia",
       "capital": "Varsavia",
       "facts": [
-        "Vanta 17 premi Nobel nella sua storia.",
+        "La Polonia ha avuto 17 premi Nobel.",
         "Marie Curie (nata Skłodowska) era polacca.",
-        "Ha adottato la prima costituzione in Europa (1791).",
+        "La Polonia ha adottato la prima costituzione d'Europa (1791).",
         "Il castello di Malbork è il più grande al mondo per superficie.",
         "L'origine della vodka è contesa tra Polonia e Russia.",
         "Papa Giovanni Paolo II era polacco.",
         "La Polonia è scomparsa dalle mappe per 123 anni.",
         "La foresta di Białowieża ospita gli ultimi bisonti europei selvaggi.",
-        "È uno dei maggiori esportatori di ambra.",
-        "È comune mangiare la pizza con il ketchup."
+        "La Polonia è uno dei maggiori esportatori di ambra.",
+        "In Polonia è normale mangiare la pizza con il ketchup."
       ]
     },
     "620": {
       "name": "Portogallo",
       "capital": "Lisbona",
       "facts": [
-        "Ha i confini più antichi d'Europa (definiti nel 1143).",
-        "Produce il 50% del sughero mondiale.",
+        "Il Portogallo ha i confini nazionali più antichi d'Europa (fissati nel 1143).",
+        "Il Portogallo produce il 50% del sughero mondiale.",
         "Il ponte Vasco da Gama è il più lungo d'Europa.",
         "Il vino Porto prende il nome dalla città di Porto.",
-        "I suoi esploratori (Magellano, Vasco da Gama) hanno mappato il mondo.",
-        "Ospita la libreria più antica del mondo (Bertrand, Lisbona).",
-        "Le piastrelle dipinte (Azulejos) sono un simbolo nazionale.",
+        "Esploratori portoghesi come Vasco da Gama e Magellano guidarono alcuni dei primi viaggi intorno all'Africa e attorno al globo.",
+        "A Lisbona c'è la libreria più antica del mondo, la Bertrand.",
+        "Le piastrelle dipinte, gli azulejos, sono un simbolo nazionale.",
         "La musica Fado è patrimonio immateriale UNESCO.",
         "La tempura giapponese deriva da un piatto portoghese.",
-        "Nazaré ha alcune delle onde più alte al mondo per il surf."
+        "A Nazaré si surfano alcune delle onde più alte del mondo."
       ]
     },
     "642": {
@@ -607,10 +617,10 @@
       "capital": "Bucarest",
       "facts": [
         "Il Palazzo del Parlamento è l'edificio amministrativo più pesante al mondo.",
-        "È la patria della leggenda di Dracula (Vlad l'Impalatore).",
+        "La leggenda di Dracula nasce in Romania, dalla figura di Vlad l'Impalatore.",
         "Calea Victoriei è stata la prima strada asfaltata in Romania.",
-        "Ha una delle velocità 4G più alte in Europa.",
-        "Ha la più grande popolazione di orsi bruni in Europa (esclusa la Russia).",
+        "La Romania ha una delle reti 4G più veloci d'Europa.",
+        "Esclusa la Russia, la Romania ha la popolazione di orsi bruni più grande d'Europa.",
         "Timișoara fu la prima città europea con illuminazione stradale elettrica.",
         "Il famoso scultore Constantin Brâncuși era rumeno.",
         "Il Delta del Danubio è una riserva della biosfera UNESCO.",
@@ -622,31 +632,31 @@
       "name": "Slovacchia",
       "capital": "Bratislava",
       "facts": [
-        "Ha il più alto numero di castelli pro capite al mondo.",
-        "Ha più di 6.000 grotte.",
-        "Bratislava è l'unica capitale che confina con due stati (Austria, Ungheria).",
-        "Il centro geografico dell'Europa si trova qui (secondo una misurazione).",
+        "La Slovacchia ha più castelli per abitante di qualsiasi altro paese.",
+        "In Slovacchia ci sono più di 6.000 grotte.",
+        "Bratislava è l'unica capitale che confina con due stati: Austria e Ungheria.",
+        "Secondo una misurazione, il centro geografico dell'Europa si trova in Slovacchia.",
         "Vlkolínec è un villaggio patrimonio UNESCO di architettura popolare.",
-        "Produce il maggior numero di auto pro capite al mondo.",
+        "La Slovacchia produce più auto per abitante di qualsiasi altro paese.",
         "I Monti Tatra sono le montagne alpine più piccole d'Europa.",
-        "Il piatto nazionale è gnocchi di patate con formaggio di pecora.",
-        "L'auto volante (AeroMobil) è stata sviluppata qui.",
-        "La sua bandiera è molto simile a quelle di Slovenia e Russia."
+        "Il piatto nazionale sono gli gnocchi di patate con formaggio di pecora.",
+        "L'auto volante AeroMobil è stata sviluppata in Slovacchia.",
+        "La bandiera slovacca è molto simile a quelle di Slovenia e Russia."
       ]
     },
     "705": {
       "name": "Slovenia",
       "capital": "Lubiana",
       "facts": [
-        "È uno dei paesi più verdi del mondo (60% foreste).",
-        "L'apicoltura è una tradizione enorme (Giornata Mondiale delle Api).",
+        "È uno dei paesi più verdi del mondo: il 60% è coperto da foreste.",
+        "L'apicoltura è una grande tradizione slovena, ed è da qui che è partita la Giornata mondiale delle api.",
         "Le Grotte di Postumia ospitano il 'proteo', un anfibio simile a un drago.",
         "La prima coppia sposata a scalare l'Everest era slovena.",
-        "C'è un vigneto ogni 70 abitanti.",
-        "Il monte Triglav è il simbolo nazionale sulla bandiera.",
+        "In Slovenia c'è un vigneto ogni 70 abitanti.",
+        "Il monte Triglav è il simbolo nazionale e compare sulla bandiera.",
         "Ha una delle più grandi popolazioni di orsi in Europa.",
-        "Il Lago di Bled con la sua isola è un'icona mondiale.",
-        "Melania Trump è originaria di qui.",
+        "Il lago di Bled, con la chiesetta sull'isola, è uno dei luoghi più conosciuti della Slovenia.",
+        "Melania Trump è nata in Slovenia.",
         "Lo sci è lo sport nazionale."
       ]
     },
@@ -654,32 +664,32 @@
       "name": "Spagna",
       "capital": "Madrid",
       "facts": [
-        "Ha più bar per abitante di qualsiasi altro paese UE.",
-        "È stato il primo impero globale su cui 'non tramontava mai il sole'.",
-        "Produce il 43% dell'olio d'oliva mondiale.",
+        "La Spagna ha più bar per abitante di qualsiasi altro paese dell'UE.",
+        "La Spagna è stata il primo impero globale su cui 'non tramontava mai il sole'.",
+        "La Spagna produce il 43% dell'olio d'oliva mondiale.",
         "La Sagrada Familia è in costruzione dal 1882.",
         "Lo spagnolo è la seconda lingua madre più parlata al mondo.",
-        "È l'unico paese europeo a produrre banane (Canarie).",
-        "Famosa per la corsa dei tori a Pamplona.",
-        "Ospita il ristorante più antico del mondo (Botín, 1725).",
-        "Il mocio (spazzolone lavapavimenti) è un'invenzione spagnola.",
-        "È leader mondiale nella donazione di organi."
+        "È l'unico paese europeo che produce banane, alle Canarie.",
+        "La Spagna è famosa per la corsa dei tori di Pamplona.",
+        "A Madrid c'è il ristorante più antico del mondo, il Botín, aperto nel 1725.",
+        "Il mocio per lavare i pavimenti è un'invenzione spagnola.",
+        "La Spagna è prima al mondo per donazioni di organi."
       ]
     },
     "752": {
       "name": "Svezia",
       "capital": "Stoccolma",
       "facts": [
-        "Non è stata in guerra per oltre 200 anni (dal 1814).",
+        "La Svezia non combatte una guerra da più di 200 anni (dal 1814).",
         "Importa rifiuti da altri paesi per alimentare i suoi inceneritori.",
-        "Il gruppo pop ABBA proviene da qui.",
-        "È la patria di IKEA, Volvo e H&M.",
-        "Ha dato i natali a Spotify e Skype (co-fondato).",
-        "Gli incidenti con le alci sono un pericolo reale sulle strade.",
-        "I premi Nobel vengono assegnati qui (tranne quello per la Pace).",
-        "La Fika (pausa caffè) è un'istituzione sociale sacra.",
-        "Ha 267.570 isole, più di qualsiasi altro paese.",
-        "Ricicla il 99% dei rifiuti domestici."
+        "Gli ABBA vengono dalla Svezia.",
+        "IKEA, Volvo e H&M sono svedesi.",
+        "Spotify è nato in Svezia, e anche Skype è stato fondato in parte da svedesi.",
+        "Sulle strade svedesi gli incidenti con le alci sono un pericolo reale.",
+        "I premi Nobel si assegnano in Svezia, tranne quello per la pace.",
+        "La fika, la pausa caffè svedese, è un'abitudine quotidiana al lavoro e a casa.",
+        "La Svezia ha 267.570 isole, più di qualsiasi altro paese.",
+        "La Svezia ricicla il 99% dei rifiuti domestici."
       ]
     },
     "040": {
@@ -689,7 +699,7 @@
         "Vienna ospita il parco di divertimenti più antico del mondo ancora in funzione: il Prater.",
         "Il 62% del territorio austriaco è coperto dalle Alpi.",
         "La macchina da cucire è stata inventata dall'austriaco Josef Madersperger.",
-        "Ospita lo zoo più antico del mondo (Tiergarten Schönbrunn).",
+        "Vienna ha lo zoo più antico del mondo, il Tiergarten Schönbrunn.",
         "Il fondatore della Porsche, Ferdinand Porsche, era austriaco.",
         "L'Austria non è membro della NATO ed è costituzionalmente neutrale.",
         "La bandiera nazionale è una delle più antiche al mondo (1191).",
@@ -708,7 +718,7 @@
         "Il Belgio detiene il record mondiale per il periodo più lungo senza governo (541 giorni).",
         "Ospita Tomorrowland, uno dei più grandi festival musicali al mondo.",
         "Si dice che le patatine fritte siano state inventate qui.",
-        "Ha il più alto numero di castelli per metro quadrato.",
+        "Il Belgio ha più castelli per chilometro quadrato di qualsiasi altro paese.",
         "Le palle da biliardo sono state inventate in Belgio.",
         "I Puffi sono stati creati dall'artista belga Peyo.",
         "Bruxelles è considerata la capitale dell'Unione Europea."
@@ -716,39 +726,39 @@
     }
   },
   "quiz": {
-    "heroTitle": "Modalità Quiz UE",
-    "heroSubtitle": "Scegli una delle 4 sezioni e rispondi a 10 domande.",
-    "pageTitle": "Modalità Quiz UE",
+    "heroTitle": "Quiz sull'UE",
+    "heroSubtitle": "Scegli un argomento e rispondi a 10 domande",
+    "pageTitle": "Quiz sull'UE",
     "backToMenu": "Torna al menu",
-    "bannerTitle": "Modalità Quiz UE",
-    "bannerSubtitle": "Scegli una delle 4 sezioni e rispondi a 10 domande per categoria.",
+    "bannerTitle": "Quiz sull'UE",
+    "bannerSubtitle": "Quattro argomenti, 10 domande ciascuno",
     "bannerCta": "Avvia quiz",
     "progress": "Domanda {current} di {total}",
-    "chooseAnotherCategory": "Scegli un'altra categoria",
+    "chooseAnotherCategory": "Scegli un altro argomento",
     "nextQuestion": "Domanda successiva",
     "finishQuiz": "Termina quiz",
-    "feedbackCorrect": "Corretto!",
-    "feedbackWrong": "Non esatto.",
-    "reopenExplanation": "Riapri spiegazione",
+    "feedbackCorrect": "Giusto",
+    "feedbackWrong": "Non proprio",
+    "reopenExplanation": "Rivedi la spiegazione",
     "correctAnswerLabel": "Risposta corretta:",
     "gotIt": "Ho capito",
-    "imageCaption": "Immagine collegata a questa domanda.",
+    "imageCaption": "Un'immagine legata a questa domanda",
     "imageAlt": "Immagine quiz per {category}, domanda {number}",
     "imageMissingAlt": "Immagine non ancora disponibile",
-    "resultTitle": "Sezione completata!",
+    "resultTitle": "Argomento completato",
     "resultTitleQuizCompleted": "Quiz completato",
-    "resultScore": "Hai totalizzato {score} su {total}.",
-    "retryCategory": "Riprova questa categoria",
+    "resultScore": "Hai risposto bene a {score} domande su {total}.",
+    "retryCategory": "Riprova questo argomento",
     "sourceLabel": "Fonte:",
     "sourceDefaultLabel": "Sito ufficiale UE",
-    "reviewAnswers": "Rivedi risposte",
-    "hideReview": "Nascondi riepilogo",
+    "reviewAnswers": "Rivedi le risposte",
+    "hideReview": "Nascondi le risposte",
     "reviewQuestionLabel": "Domanda {number}",
     "yourAnswer": "La tua risposta:",
-    "notAnswered": "Non risposta",
+    "notAnswered": "Nessuna risposta",
     "shareTitle": "Condividi il tuo risultato",
-    "shareHint": "Hai fatto {score}/{total}. Fallo sapere ai tuoi amici!",
-    "shareMessage": "Ho ottenuto {score}/{total} nella categoria \"{category}\" di EU Puzzle. Provalo anche tu!",
+    "shareHint": "Hai fatto {score}/{total}. Mandalo a un amico.",
+    "shareMessage": "Ho fatto {score}/{total} su \"{category}\" in EU Puzzle. Riesci a fare meglio?",
     "shareNative": "Condividi",
     "shareNativeSuccess": "Risultato condiviso.",
     "shareX": "Condividi su X",
@@ -758,23 +768,23 @@
     "copyResult": "Copia risultato",
     "shareCopied": "Risultato copiato negli appunti.",
     "shareCopyFailed": "Impossibile copiare il risultato.",
-    "sharePopupBlocked": "Popup bloccato dal browser. Consenti i popup e riprova.",
+    "sharePopupBlocked": "Il browser ha bloccato la finestra di condivisione. Consenti i popup per questo sito e riprova.",
     "categories": {
       "whatIsEu": {
         "title": "Che cos'è l'Unione Europea?",
-        "description": "Origini, valori, trattati e stati membri."
+        "description": "Da dove nasce, i suoi valori, i trattati e gli stati membri"
       },
       "howEuWorks": {
         "title": "Come funziona l'UE?",
-        "description": "Istituzioni, leggi, bilancio e decisioni."
+        "description": "Istituzioni, leggi, bilancio e come si prendono le decisioni"
       },
       "euInDailyLife": {
-        "title": "In che modo l'UE influisce sulla tua vita?",
-        "description": "Diritti, mobilità, denaro e vantaggi pratici."
+        "title": "Cosa cambia l'UE nella tua vita?",
+        "description": "Diritti, viaggi, soldi e vantaggi di tutti i giorni"
       },
       "euAgenda": {
-        "title": "Qual è l'agenda dell'UE?",
-        "description": "Clima, digitale, sicurezza e crescita."
+        "title": "Di cosa si occupa oggi l'UE?",
+        "description": "Clima, digitale, sicurezza ed economia"
       }
     },
     "questions": {
@@ -788,9 +798,9 @@
             "32"
           ],
           "answer": 0,
-          "explanation": "L'Unione Europea conta attualmente 27 stati membri.",
+          "explanation": "L'UE ha 27 stati membri.",
           "imageLink": "assets/quiz-images/what-is-eu/q01.png",
-          "correctAnswerDetail": "La risposta corretta e \"27\". L'UE nasce dal percorso iniziato con la CECA (1951) a 6 paesi e con la CEE del Trattato di Roma (1957). Diventa Unione Europea con Maastricht il 1 novembre 1993, si allarga soprattutto nel 2004, 2007 e 2013, e oggi conta 27 stati membri dopo l'uscita del Regno Unito nel 2020.",
+          "correctAnswerDetail": "La risposta corretta è \"27\". L'UE è partita con sei paesi nella CECA (1951) e nella CEE, nata con il Trattato di Roma nel 1957. Con il Trattato di Maastricht, il 1° novembre 1993, è diventata Unione Europea. È cresciuta soprattutto nel 2004, nel 2007 e nel 2013, e dal 2020, con l'uscita del Regno Unito, conta 27 membri.",
           "source": {
             "url": "https://european-union.europa.eu/principles-countries-history/eu-countries_it",
             "label": "Sito ufficiale UE"
@@ -805,16 +815,16 @@
             "Accordo di Schengen"
           ],
           "answer": 1,
-          "explanation": "Il Trattato di Maastricht ha istituito formalmente l'UE nel 1993.",
+          "explanation": "Il Trattato di Maastricht ha creato l'UE nel 1993.",
           "imageLink": "assets/quiz-images/what-is-eu/q02.png",
-          "correctAnswerDetail": "La risposta corretta e \"Trattato di Maastricht\". Firmato nel 1992 ed entrato in vigore il 1 novembre 1993, ha creato formalmente l'Unione Europea e introdotto la cittadinanza europea. Ha anche avviato il percorso dell'Unione economica e monetaria che ha portato all'euro.",
+          "correctAnswerDetail": "La risposta corretta è \"Trattato di Maastricht\". Il Trattato di Maastricht è stato firmato nel 1992 ed è entrato in vigore il 1° novembre 1993. Ha creato l'Unione Europea e la cittadinanza europea, e ha fissato il percorso verso l'unione economica e monetaria da cui è nato l'euro.",
           "source": {
             "url": "https://culture.ec.europa.eu/it/cultural-heritage/initiatives-and-success-stories/european-heritage-label/european-heritage-label-sites/maastricht-treaty-the-netherlands",
             "label": "Sito ufficiale UE"
           }
         },
         {
-          "question": "Quale citta e considerata capitale de facto dell'UE?",
+          "question": "Quale città è considerata la capitale di fatto dell'UE?",
           "options": [
             "Strasburgo",
             "Francoforte",
@@ -822,9 +832,9 @@
             "Lussemburgo"
           ],
           "answer": 2,
-          "explanation": "Le principali istituzioni UE hanno sede a Bruxelles.",
+          "explanation": "Quasi tutte le principali istituzioni dell'UE hanno sede a Bruxelles.",
           "imageLink": "assets/quiz-images/what-is-eu/q03.png",
-          "correctAnswerDetail": "La risposta corretta e \"Bruxelles\". Bruxelles è diventata nel tempo la sede operativa principale delle istituzioni UE, con Commissione e Consiglio già concentrate li dal 1958. In seguito ha ospitato stabilmente i vertici politici europei, affermandosi come capitale di fatto dell'Unione.",
+          "correctAnswerDetail": "La risposta corretta è \"Bruxelles\". Dal 1958 la Commissione e il Consiglio hanno concentrato a Bruxelles gran parte del loro personale. Più tardi anche i vertici del Consiglio europeo si sono stabiliti lì: l'UE non ha una capitale ufficiale, ma la maggior parte delle decisioni si prende a Bruxelles.",
           "source": {
             "url": "https://commission.europa.eu/get-involved/visit-european-commission/visitors-centre_it",
             "label": "Sito ufficiale UE"
@@ -839,9 +849,9 @@
             "Imporre una sola lingua ufficiale"
           ],
           "answer": 1,
-          "explanation": "Il mercato unico consente libera circolazione di beni, servizi, capitali e persone.",
+          "explanation": "Il mercato unico permette a merci, servizi, capitali e persone di circolare liberamente.",
           "imageLink": "assets/quiz-images/what-is-eu/q04.png",
-          "correctAnswerDetail": "La risposta corretta e \"Eliminare barriere a scambi e mobilità\". Il mercato unico è stato completato il 1 gennaio 1993, su basi poste dal Trattato di Roma (1957) e dall'Atto Unico Europeo (1986). L'obiettivo e la libera circolazione di beni, servizi, capitali e persone.",
+          "correctAnswerDetail": "La risposta corretta è \"Rimuovere barriere a commercio e mobilità\". Il mercato unico è stato completato il 1° gennaio 1993, sulla base del Trattato di Roma (1957) e dell'Atto unico europeo (1986). Merci, servizi, denaro e persone si spostano tra i paesi membri senza barriere alle frontiere.",
           "source": {
             "url": "https://commission.europa.eu/topics/single-market_it",
             "label": "Sito ufficiale UE"
@@ -856,9 +866,9 @@
             "Frontiere chiuse"
           ],
           "answer": 2,
-          "explanation": "La dignità umana è uno dei valori fondamentali dei trattati UE.",
+          "explanation": "La dignità umana è uno dei valori scritti nei trattati dell'UE.",
           "imageLink": "assets/quiz-images/what-is-eu/q05.png",
-          "correctAnswerDetail": "La risposta corretta e \"Dignità umana\". La dignità umana è al centro dei valori UE, richiamata dall'articolo 2 del Trattato sull'Unione Europea. La Carta dei diritti fondamentali, proclamata nel 2000 e resa vincolante dal 2009, ha rafforzato questa tutela.",
+          "correctAnswerDetail": "La risposta corretta è \"Dignità umana\". L'articolo 2 del Trattato sull'Unione Europea elenca la dignità umana tra i valori dell'UE. La Carta dei diritti fondamentali, proclamata nel 2000 e vincolante dal 2009, la tutela per legge.",
           "source": {
             "url": "https://commission.europa.eu/topics/human-rights/your-fundamental-rights-eu/know-your-rights/dignity_it",
             "label": "Sito ufficiale UE"
@@ -873,9 +883,9 @@
             "12 istituzioni"
           ],
           "answer": 1,
-          "explanation": "Le 12 stelle rappresentano unità, solidarietà e armonia.",
+          "explanation": "Le 12 stelle rappresentano unità, solidarietà e armonia. Non contano gli stati membri.",
           "imageLink": "assets/quiz-images/what-is-eu/q06.png",
-          "correctAnswerDetail": "La risposta corretta e \"unità e armonia\". La bandiera a 12 stelle fu adottata dal Consiglio d'Europa nel 1955 e poi dalle Comunita europee nel 1986. Il numero 12 non indica gli stati membri, ma un simbolo di unità, completezza e continuità.",
+          "correctAnswerDetail": "La risposta corretta è \"Unità e armonia\". Il Consiglio d'Europa ha adottato la bandiera a 12 stelle nel 1955 e le Comunità europee l'hanno fatta propria nel 1986. Dodici è un numero tradizionale di completezza, quindi resta uguale qualunque sia il numero dei paesi membri.",
           "source": {
             "url": "https://european-union.europa.eu/news-and-events/news-and-stories/flying-eu-flag-40-years-2025-06-27_it",
             "label": "Sito ufficiale UE"
@@ -890,9 +900,9 @@
             "2007"
           ],
           "answer": 1,
-          "explanation": "Banconote e monete in euro sono entrate in circolazione nel 2002.",
+          "explanation": "Banconote e monete in euro sono arrivate nel 2002.",
           "imageLink": "assets/quiz-images/what-is-eu/q07.png",
-          "correctAnswerDetail": "La risposta corretta e \"2002\". L'euro è nato come valuta contabile nel 1999 e ha iniziato a circolare in banconote e monete il 1 gennaio 2002. È stata una delle più grandi transizioni monetarie della storia contemporanea.",
+          "correctAnswerDetail": "La risposta corretta è \"2002\". Dal 1999 l'euro era usato da banche e mercati. Banconote e monete sono arrivate il 1° gennaio 2002, quando centinaia di milioni di persone hanno cambiato valuta nello stesso giorno.",
           "source": {
             "url": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-banknotes_it",
             "label": "Sito ufficiale UE"
@@ -903,30 +913,30 @@
           "options": [
             "Tutti i paesi europei entrano automaticamente",
             "Servono criteri e approvazione unanime",
-            "Decide solo l ONU",
+            "Decide solo l'ONU",
             "Qualsiasi paese entra in un anno"
           ],
           "answer": 1,
-          "explanation": "Ogni candidato deve soddisfare criteri e ottenere il consenso di tutti gli stati membri.",
+          "explanation": "Un paese candidato deve rispettare i criteri di ingresso e ottenere il sì di tutti gli stati membri.",
           "imageLink": "assets/quiz-images/what-is-eu/q08.png",
-          "correctAnswerDetail": "La risposta corretta e \"L'adesione richiede criteri e approvazione unanime\". Dal 1993, con i criteri di Copenaghen, i paesi candidati devono soddisfare standard politici, economici e giuridici. L'ingresso richiede poi unanimita in Consiglio, consenso del Parlamento europeo e ratifiche nazionali.",
+          "correctAnswerDetail": "La risposta corretta è \"Servono criteri e approvazione unanime\". Dal 1993 i criteri di Copenaghen fissano gli standard politici, economici e giuridici che un candidato deve rispettare. Per entrare servono poi il voto unanime del Consiglio, l'approvazione del Parlamento europeo e la ratifica di ogni stato membro.",
           "source": {
             "url": "https://eur-lex.europa.eu/IT/legal-content/glossary/accession-criteria-copenhagen-criteria.html",
             "label": "Sito ufficiale UE"
           }
         },
         {
-          "question": "Che tipo di organizzazione e l'UE?",
+          "question": "Che tipo di organizzazione è l'UE?",
           "options": [
             "Uno stato federale",
             "Unione intergovernativa e sovranazionale",
-            "Un alleanza militare",
+            "Un'alleanza militare",
             "Un club economico privato"
           ],
           "answer": 1,
-          "explanation": "L'UE combina istituzioni sovranazionali e cooperazione tra stati membri.",
+          "explanation": "L'UE unisce istituzioni europee comuni e cooperazione tra i governi nazionali.",
           "imageLink": "assets/quiz-images/what-is-eu/q09.png",
-          "correctAnswerDetail": "La risposta corretta e \"Un'unione intergovernativa e sovranazionale\". L'UE combina poteri condivisi tra istituzioni comuni e governi nazionali. Questo modello ibrido si e formato dal 1951 (CECA) al 1957 (CEE) fino al quadro politico unificato del 1993.",
+          "correctAnswerDetail": "La risposta corretta è \"Unione intergovernativa e sovranazionale\". Alcune decisioni spettano alle istituzioni comuni dell'UE, altre ai governi nazionali che lavorano insieme: l'UE non è né uno stato federale né una normale organizzazione internazionale. Questo modello è cresciuto dalla CECA (1951) alla CEE (1957) fino all'UE del 1993.",
           "source": {
             "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/types-institutions-and-bodies_it",
             "label": "Sito ufficiale UE"
@@ -943,7 +953,7 @@
           "answer": 2,
           "explanation": "Il Regno Unito ha lasciato l'UE il 31 gennaio 2020.",
           "imageLink": "assets/quiz-images/what-is-eu/q10.png",
-          "correctAnswerDetail": "La risposta corretta e \"Regno Unito\". Dopo il referendum del 23 giugno 2016, il Regno Unito ha lasciato l'UE il 31 gennaio 2020. Il periodo transitorio si e concluso il 31 dicembre 2020, segnando la separazione operativa dal sistema UE.",
+          "correctAnswerDetail": "La risposta corretta è \"Regno Unito\". Dopo il referendum del 23 giugno 2016, il Regno Unito ha lasciato l'UE il 31 gennaio 2020. È seguito un periodo di transizione e dal 31 dicembre 2020 il diritto dell'UE non si applica più nel Regno Unito.",
           "source": {
             "url": "https://eur-lex.europa.eu/content/news/Brexit-UK-withdrawal-from-the-eu.html?locale=it",
             "label": "Sito ufficiale UE"
@@ -960,9 +970,9 @@
             "Banca centrale europea"
           ],
           "answer": 0,
-          "explanation": "La Commissione europea ha il principale potere di iniziativa legislativa.",
+          "explanation": "La Commissione europea scrive quasi tutte le nuove leggi dell'UE.",
           "imageLink": "assets/quiz-images/how-eu-works/q01.png",
-          "correctAnswerDetail": "La risposta corretta e \"Commissione europea\". La Commissione ha il principale diritto di iniziativa legislativa nel sistema UE, ruolo presente fin dalle origini delle Comunita europee e confermato dai trattati attuali. Questo meccanismo serve a tutelare l'interesse comune europeo oltre le logiche nazionali.",
+          "correctAnswerDetail": "La risposta corretta è \"Commissione europea\". La Commissione può proporre leggi fin dalle prime Comunità europee, e i trattati di oggi lo confermano. L'idea era avere un organo che scrivesse le leggi pensando a tutta l'Unione, non a un singolo paese.",
           "source": {
             "url": "https://commission.europa.eu/index_it",
             "label": "Sito ufficiale UE"
@@ -977,9 +987,9 @@
             "Consiglio"
           ],
           "answer": 1,
-          "explanation": "I cittadini UE eleggono direttamente il Parlamento europeo ogni cinque anni.",
+          "explanation": "I cittadini dell'UE eleggono il Parlamento europeo ogni cinque anni.",
           "imageLink": "assets/quiz-images/how-eu-works/q02.png",
-          "correctAnswerDetail": "La risposta corretta e \"Cittadini dell'UE\". I membri del Parlamento europeo sono eletti a suffragio universale diretto dal 1979, con elezioni ogni cinque anni. Questa scelta ha aumentato la legittimazione democratica rispetto al vecchio sistema di delegazioni nazionali.",
+          "correctAnswerDetail": "La risposta corretta è \"Cittadini UE\". Dal 1979 i cittadini votano direttamente i membri del Parlamento europeo, con elezioni ogni cinque anni. Prima erano i parlamenti nazionali a mandare i propri delegati.",
           "source": {
             "url": "https://elections.europa.eu/it/how-elections-work/",
             "label": "Sito ufficiale UE"
@@ -994,9 +1004,9 @@
             "Solo governi regionali"
           ],
           "answer": 2,
-          "explanation": "Nel Consiglio siedono i ministri nazionali competenti per materia.",
+          "explanation": "Nel Consiglio si riuniscono i ministri dei governi nazionali, divisi per materia.",
           "imageLink": "assets/quiz-images/how-eu-works/q03.png",
-          "correctAnswerDetail": "La risposta corretta e \"Ministri nazionali degli stati membri\". Il Consiglio dell'UE riunisce i ministri competenti dei governi nazionali e opera fin dall'avvio del sistema comunitario nel 1958. È l'organo in cui gli stati co-legiferano insieme al Parlamento.",
+          "correctAnswerDetail": "La risposta corretta è \"I ministri nazionali degli stati membri\". Il Consiglio dell'UE riunisce i ministri nazionali competenti per l'argomento in discussione, per esempio agricoltura o finanze. Esiste dal 1958 e approva le leggi dell'UE insieme al Parlamento.",
           "source": {
             "url": "https://www.consilium.europa.eu/it/council-eu/",
             "label": "Sito ufficiale UE"
@@ -1011,9 +1021,9 @@
             "Gestire i tribunali UE"
           ],
           "answer": 1,
-          "explanation": "Il Consiglio europeo fissa priorita e orientamento strategico.",
+          "explanation": "Il Consiglio europeo decide le priorità e la direzione generale dell'UE.",
           "imageLink": "assets/quiz-images/how-eu-works/q04.png",
-          "correctAnswerDetail": "La risposta corretta e \"Definire l'indirizzo politico generale\". Il Consiglio europeo riunisce capi di stato o di governo e orienta le priorita strategiche dell'Unione. Nato come prassi di vertici nel 1974, e diventato istituzione formale con il Trattato di Lisbona in vigore dal 2009.",
+          "correctAnswerDetail": "La risposta corretta è \"Definire orientamenti politici generali\". Il Consiglio europeo riunisce i capi di stato o di governo. I loro incontri sono iniziati nel 1974 come vertici informali, e con il Trattato di Lisbona, nel 2009, il Consiglio europeo è diventato un'istituzione ufficiale.",
           "source": {
             "url": "https://www.consilium.europa.eu/it/european-council/",
             "label": "Sito ufficiale UE"
@@ -1028,9 +1038,9 @@
             "Comitato delle regioni"
           ],
           "answer": 1,
-          "explanation": "La Corte di giustizia assicura un'interpretazione uniforme del diritto UE.",
+          "explanation": "La Corte di giustizia fa sì che il diritto dell'UE valga allo stesso modo in ogni paese.",
           "imageLink": "assets/quiz-images/how-eu-works/q05.png",
-          "correctAnswerDetail": "La risposta corretta e \"Corte di giustizia dell'UE\". La Corte, attiva fin dai primi anni 50, garantisce un'interpretazione uniforme del diritto europeo in tutti gli stati membri. Con la giurisprudenza e i rinvii pregiudiziali ha costruito principi fondamentali dell'ordinamento UE.",
+          "correctAnswerDetail": "La risposta corretta è \"Corte di giustizia dell'UE\". La Corte è nata nel 1952. I giudici nazionali possono chiederle come interpretare una legge dell'UE, e con le sue sentenze ha fissato principi come il primato del diritto europeo su quello nazionale.",
           "source": {
             "url": "https://curia.europa.eu/site/jcms/d2_5093/it/la-corte-di-giustizia",
             "label": "Sito ufficiale UE"
@@ -1045,9 +1055,9 @@
             "Dalla BCE"
           ],
           "answer": 1,
-          "explanation": "La procedura legislativa ordinaria coinvolge Parlamento e Consiglio.",
+          "explanation": "Con la procedura legislativa ordinaria devono essere d'accordo sia il Parlamento sia il Consiglio.",
           "imageLink": "assets/quiz-images/how-eu-works/q06.png",
-          "correctAnswerDetail": "La risposta corretta e \"Parlamento e Consiglio insieme\". La procedura legislativa ordinaria, consolidata con Lisbona nel 2009, attribuisce a Parlamento e Consiglio il ruolo congiunto di legislatori. In questo modo si bilanciano rappresentanza dei cittadini e rappresentanza degli stati.",
+          "correctAnswerDetail": "La risposta corretta è \"Da Parlamento e Consiglio insieme\". La procedura legislativa ordinaria nasce dalla vecchia codecisione ed è diventata la regola con il Trattato di Lisbona nel 2009. Il Parlamento rappresenta i cittadini, il Consiglio i governi, e una legge ha bisogno di entrambi.",
           "source": {
             "url": "https://commission.europa.eu/law/law-making-process/adopting-eu-law_it",
             "label": "Sito ufficiale UE"
@@ -1062,9 +1072,9 @@
             "Eurostat"
           ],
           "answer": 1,
-          "explanation": "La BCE definisce la politica monetaria per i paesi dell'euro.",
+          "explanation": "La BCE decide la politica monetaria dei paesi che usano l'euro.",
           "imageLink": "assets/quiz-images/how-eu-works/q07.png",
-          "correctAnswerDetail": "La risposta corretta e \"Banca centrale europea\". La BCE è stata istituita nel 1998 a Francoforte e guida la politica monetaria dell'area euro dal 1999. Il suo mandato principale e la stabilità dei prezzi nel medio periodo.",
+          "correctAnswerDetail": "La risposta corretta è \"Banca centrale europea\". La BCE è nata a Francoforte nel 1998 e guida la politica monetaria dei paesi dell'euro dal 1999. Il suo compito principale è mantenere stabili i prezzi.",
           "source": {
             "url": "https://www.ecb.europa.eu/ecb/all-about-us/html/index.it.html",
             "label": "Sito ufficiale UE"
@@ -1079,9 +1089,9 @@
             "Solo aiuti esterni"
           ],
           "answer": 1,
-          "explanation": "Il bilancio UE sostiene diverse politiche e programmi pluriennali.",
+          "explanation": "Il bilancio paga diverse politiche e programmi di lungo periodo.",
           "imageLink": "assets/quiz-images/how-eu-works/q08.png",
-          "correctAnswerDetail": "La risposta corretta e \"Agricoltura, coesione, ricerca e programmi\". Il bilancio UE finanzia storicamente la politica agricola comune dal 1962 e gli strumenti di coesione sviluppati dagli anni 70. Nei cicli recenti sono cresciuti anche fondi per ricerca, innovazione e transizione verde-digitale.",
+          "correctAnswerDetail": "La risposta corretta è \"Agricoltura, coesione, ricerca e programmi\". Per decenni le quote più grandi sono andate alla politica agricola comune, nata nel 1962, e ai fondi regionali creati dagli anni '70. I bilanci recenti mettono più soldi anche su ricerca, digitale e transizione verde.",
           "source": {
             "url": "https://www.consilium.europa.eu/it/policies/eu-annual-budget/",
             "label": "Sito ufficiale UE"
@@ -1096,9 +1106,9 @@
             "Solo le corti decidono la politica"
           ],
           "answer": 1,
-          "explanation": "Si interviene a livello UE solo quando e più efficace rispetto ai livelli nazionali/locali.",
+          "explanation": "L'UE interviene solo quando può fare meglio dei governi nazionali o locali.",
           "imageLink": "assets/quiz-images/how-eu-works/q09.png",
-          "correctAnswerDetail": "La risposta corretta e \"Le decisioni vanno prese il più vicino possibile ai cittadini\". Il principio di sussidiarietà è stato formalizzato con Maastricht nel 1993 e precisato nei protocolli successivi. Significa che l'UE interviene solo quando il livello nazionale o locale non e sufficiente.",
+          "correctAnswerDetail": "La risposta corretta è \"Decisioni al livello più vicino ai cittadini\". La sussidiarietà è entrata nei trattati con Maastricht nel 1993, e i protocolli successivi l'hanno precisata. L'UE agisce solo quando un obiettivo non si può raggiungere abbastanza bene a livello nazionale, regionale o locale.",
           "source": {
             "url": "https://www.europarl.europa.eu/factsheets/it/sheet/7/il-principio-di-sussidiarieta",
             "label": "Sito ufficiale UE"
@@ -1113,9 +1123,9 @@
             "Consiglio europeo"
           ],
           "answer": 0,
-          "explanation": "La Corte dei conti europea verifica la regolarità della spesa UE.",
+          "explanation": "La Corte dei conti europea controlla come vengono spesi i soldi dell'UE.",
           "imageLink": "assets/quiz-images/how-eu-works/q10.png",
-          "correctAnswerDetail": "La risposta corretta e \"Corte dei conti europea\". Creata nel 1975 è operativa dal 1977, controlla legalita, regolarita e buona gestione della spesa UE. Con Maastricht ha ottenuto pieno riconoscimento istituzionale nel sistema dell'Unione.",
+          "correctAnswerDetail": "La risposta corretta è \"Corte dei conti europea\". La Corte dei conti è stata creata nel 1975 e lavora dal 1977. Verifica che i soldi dell'UE siano spesi in modo legale e corretto, e con il Trattato di Maastricht è diventata un'istituzione a pieno titolo.",
           "source": {
             "url": "https://www.eca.europa.eu/it",
             "label": "Sito ufficiale UE"
@@ -1129,12 +1139,12 @@
             "Eurozona",
             "Area Schengen",
             "Erasmus+",
-            "Consiglio d Europa"
+            "Consiglio d'Europa"
           ],
           "answer": 1,
-          "explanation": "L'area Schengen ha rimosso molti controlli alle frontiere interne.",
+          "explanation": "L'area Schengen ha eliminato quasi tutti i controlli alle frontiere tra i suoi membri.",
           "imageLink": "assets/quiz-images/eu-daily-life/q01.png",
-          "correctAnswerDetail": "La risposta corretta e \"Area Schengen\". L'Accordo di Schengen e del 1985, la Convenzione di applicazione del 1990 e l'avvio pratico dell'area senza controlli sistematici alle frontiere interne e del 1995. Schengen è stato integrato nel diritto UE con il Trattato di Amsterdam in vigore dal 1999.",
+          "correctAnswerDetail": "La risposta corretta è \"Area Schengen\". L'Accordo di Schengen è stato firmato nel 1985 e la convenzione che lo applica nel 1990. I controlli alle frontiere tra i primi membri sono finiti nel 1995, e nel 1999 il Trattato di Amsterdam ha portato Schengen nel diritto dell'UE.",
           "source": {
             "url": "https://www.consilium.europa.eu/it/policies/schengen-area/",
             "label": "Sito ufficiale UE"
@@ -1149,9 +1159,9 @@
             "InvestEU"
           ],
           "answer": 1,
-          "explanation": "Erasmus+ finanzia mobilità in istruzione, formazione e gioventù.",
+          "explanation": "Erasmus+ finanzia studio, formazione e scambi giovanili all'estero.",
           "imageLink": "assets/quiz-images/eu-daily-life/q02.png",
-          "correctAnswerDetail": "La risposta corretta e \"Erasmus+\". Erasmus nasce nel 1987 come programma di mobilità studentesca e diventa un simbolo dell'integrazione europea. Dal 2014 Erasmus+ ha unificato e ampliato molte iniziative, con un nuovo ciclo 2021-2027 più esteso e finanziato.",
+          "correctAnswerDetail": "La risposta corretta è \"Erasmus+\". Erasmus è nato nel 1987 ed è diventato uno dei programmi europei più conosciuti. Nel 2014 si è unito ad altri programmi diventando Erasmus+, e il ciclo 2021-2027 ha più fondi e più posti.",
           "source": {
             "url": "https://erasmus-plus.ec.europa.eu/it",
             "label": "Sito ufficiale UE"
@@ -1166,9 +1176,9 @@
             "Cashback garantito"
           ],
           "answer": 2,
-          "explanation": "La normativa UE prevede spesso 14 giorni per recedere da acquisti a distanza.",
+          "explanation": "Per quasi tutto quello che compri online, la legge dell'UE ti dà 14 giorni per ripensarci.",
           "imageLink": "assets/quiz-images/eu-daily-life/q03.png",
-          "correctAnswerDetail": "La risposta corretta e \"Diritto di recesso entro 14 giorni\". Questo diritto è stato armonizzato dalla Direttiva 2011/83/UE sui diritti dei consumatori, applicata in gran parte dal 2014. Consente di annullare molti acquisti online o a distanza senza dover motivare la scelta.",
+          "correctAnswerDetail": "La risposta corretta è \"Diritto di recesso di 14 giorni\". La Direttiva 2011/83/UE sui diritti dei consumatori ha fissato la stessa regola in tutta l'UE, applicata nella maggior parte dei paesi dal 2014. Puoi annullare quasi tutti gli acquisti online o a distanza entro 14 giorni senza dare spiegazioni.",
           "source": {
             "url": "https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_it.htm",
             "label": "Sito ufficiale UE"
@@ -1183,9 +1193,9 @@
             "Valgono solo fuori dalle capitali"
           ],
           "answer": 1,
-          "explanation": "Le regole roam like at home hanno ridotto o eliminato molti sovrapprezzi di roaming.",
+          "explanation": "Con il Roam Like at Home, quasi tutti i piani non fanno più pagare extra per usare il telefono in un altro paese dell'UE.",
           "imageLink": "assets/quiz-images/eu-daily-life/q04.png",
-          "correctAnswerDetail": "La risposta corretta e \"Sono state abolite nella maggior parte dei piani\". Le regole Roam Like at Home sono entrate in vigore il 15 giugno 2017 e hanno eliminato gran parte dei sovrapprezzi di roaming nell'UE. La disciplina è stata poi rinnovata per garantire continuità ai cittadini.",
+          "correctAnswerDetail": "La risposta corretta è \"Sono stati eliminati nella maggior parte dei piani\". Le regole Roam Like at Home sono partite il 15 giugno 2017 e hanno eliminato quasi tutti i costi di roaming dentro l'UE. Da allora sono state rinnovate: usare il telefono all'estero nell'UE costa come a casa.",
           "source": {
             "url": "https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/index_it.htm",
             "label": "Sito ufficiale UE"
@@ -1200,9 +1210,9 @@
             "Nessuna registrazione necessaria"
           ],
           "answer": 0,
-          "explanation": "I cittadini UE hanno diritti di mobilità, con condizioni previste da norme UE e nazionali.",
+          "explanation": "I cittadini dell'UE possono trasferirsi in un altro paese membro per lavorare, alle condizioni fissate da regole europee e nazionali.",
           "imageLink": "assets/quiz-images/eu-daily-life/q05.png",
-          "correctAnswerDetail": "La risposta corretta e \"Diritto di lavorare e risiedere secondo le regole UE\". La libera circolazione dei lavoratori ha radici nel Trattato di Roma del 1957 ed è stata rafforzata dalla cittadinanza UE introdotta nel 1993. Questo ha facilitato mobilità professionale e residenza transfrontaliera.",
+          "correctAnswerDetail": "La risposta corretta è \"Diritto di lavorare e risiedere secondo le regole UE\". La libera circolazione dei lavoratori risale al Trattato di Roma del 1957. La cittadinanza europea, introdotta a Maastricht nel 1993, l'ha estesa: quasi tutti i cittadini possono vivere e lavorare in un altro stato membro con poche pratiche.",
           "source": {
             "url": "https://europa.eu/youreurope/business/human-resources/cross-border-posted-workers/posting-staff-abroad/index_it.htm",
             "label": "Sito ufficiale UE"
@@ -1211,15 +1221,15 @@
         {
           "question": "Come aiuta l'euro nella vita quotidiana nei paesi che lo usano?",
           "options": [
-            "Elimina tutta l inflazione",
+            "Elimina tutta l'inflazione",
             "Riduce i costi di cambio nell'area euro",
             "Sostituisce tutte le tasse locali",
             "Rende uguali tutti gli stipendi"
           ],
           "answer": 1,
-          "explanation": "Una valuta comune semplifica pagamenti e viaggi nell'area euro.",
+          "explanation": "Con una moneta unica pagare e viaggiare nei paesi dell'euro è più semplice.",
           "imageLink": "assets/quiz-images/eu-daily-life/q06.png",
-          "correctAnswerDetail": "La risposta corretta e \"Elimina i costi di cambio nell'area euro\". Con l'euro, 1999 in forma contabile e 2002 in contanti, cittadini e imprese hanno ridotto commissioni e incertezza sui cambi tra paesi aderenti. L'effetto e particolarmente visibile nei viaggi e nei pagamenti quotidiani.",
+          "correctAnswerDetail": "La risposta corretta è \"Riduce i costi di cambio nell'area euro\". L'euro è stato usato come moneta contabile dal 1999 e in contanti dal 2002. Da allora persone e imprese dei paesi dell'euro non pagano commissioni di cambio e non devono preoccuparsi dei tassi quando trattano tra loro.",
           "source": {
             "url": "https://commission.europa.eu/funding-tenders/procedures-guidelines-tenders/information-contractors-and-beneficiaries/exchange-rate-inforeuro_it",
             "label": "Sito ufficiale UE"
@@ -1234,9 +1244,9 @@
             "Slot aeroportuali"
           ],
           "answer": 1,
-          "explanation": "Il GDPR disciplina protezione e trattamento dei dati personali.",
+          "explanation": "Il GDPR stabilisce come i dati personali vengono raccolti, usati e protetti.",
           "imageLink": "assets/quiz-images/eu-daily-life/q07.png",
-          "correctAnswerDetail": "La risposta corretta e \"Dati personali e privacy\". Il GDPR, Regolamento UE 2016/679, è stato adottato nel 2016 ed e applicabile dal 25 maggio 2018. Ha aggiornato le garanzie per i cittadini, aumentando trasparenza, controllo sui dati e responsabilita delle organizzazioni.",
+          "correctAnswerDetail": "La risposta corretta è \"Dati personali e privacy\". Il GDPR (Regolamento UE 2016/679) è stato adottato nel 2016 e si applica dal 25 maggio 2018. Ha dato alle persone più controllo sui propri dati, e molti paesi fuori dall'UE lo hanno copiato.",
           "source": {
             "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
             "label": "Sito ufficiale UE"
@@ -1246,14 +1256,14 @@
           "question": "Quale supporto danno le regole UE sul coordinamento sociale?",
           "options": [
             "Una pensione UE unica per tutti",
-            "Portabilita e coordinamento dei diritti sociali",
+            "Portabilità e coordinamento dei diritti sociali",
             "Stesso salario obbligatorio in tutti i paesi",
             "Casa gratuita automatica"
           ],
           "answer": 1,
-          "explanation": "Il coordinamento UE aiuta a mantenere i diritti sociali quando ci si sposta tra paesi.",
+          "explanation": "Le regole di coordinamento dell'UE ti fanno conservare i diritti previdenziali quando ti trasferisci in un altro paese.",
           "imageLink": "assets/quiz-images/eu-daily-life/q08.png",
-          "correctAnswerDetail": "La risposta corretta e \"Portabilita/coordinamento dei diritti di sicurezza sociale\". Le regole UE di coordinamento, in particolare i regolamenti 883/2004 e 987/2009, evitano che chi si sposta perda diritti pensionistici, sanitari o familiari. L'UE coordina i sistemi nazionali senza sostituirli.",
+          "correctAnswerDetail": "La risposta corretta è \"Portabilità e coordinamento dei diritti sociali\". I regolamenti 883/2004 e 987/2009 evitano che chi si sposta tra paesi perda pensione, assistenza sanitaria o assegni familiari. Ogni paese tiene il suo sistema, e le regole dell'UE li collegano.",
           "source": {
             "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination_it",
             "label": "Sito ufficiale UE"
@@ -1268,9 +1278,9 @@
             "Copre solo cure dentistiche"
           ],
           "answer": 1,
-          "explanation": "La TEAM facilita l accesso a cure pubbliche necessarie durante soggiorni temporanei.",
+          "explanation": "La TEAM ti dà accesso alle cure pubbliche necessarie durante un soggiorno temporaneo all'estero.",
           "imageLink": "assets/quiz-images/eu-daily-life/q09.png",
-          "correctAnswerDetail": "La risposta corretta e \"Accesso alle cure pubbliche necessarie durante soggiorni temporanei\". La TEAM EHIC è stata introdotta nel 2004, sostituendo moduli precedenti in molti casi. Aiuta a ottenere cure medicalmente necessarie nel sistema pubblico del paese ospitante.",
+          "correctAnswerDetail": "La risposta corretta è \"Accesso a cure pubbliche necessarie durante soggiorni temporanei\". La tessera europea di assicurazione malattia (TEAM, in inglese EHIC) è arrivata nel 2004 e ha sostituito vari moduli cartacei. Se ti ammali in viaggio, ti dà le cure necessarie nel sistema pubblico del posto, alle stesse condizioni dei residenti.",
           "source": {
             "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_it",
             "label": "Sito ufficiale UE"
@@ -1285,9 +1295,9 @@
             "Rimuovendo tutte le etichette"
           ],
           "answer": 1,
-          "explanation": "Standard comuni aumentano sicurezza, comparabilita e fiducia nel mercato unico.",
+          "explanation": "Standard comuni rendono i prodotti più sicuri e più facili da confrontare nel mercato unico.",
           "imageLink": "assets/quiz-images/eu-daily-life/q10.png",
-          "correctAnswerDetail": "La risposta corretta e \"Con standard comuni di sicurezza e qualità\". L'armonizzazione tecnica europea si e rafforzata con il mercato unico dagli anni 80 in poi. Regole comuni e sistemi di conformita aumentano sicurezza dei prodotti e fiducia dei consumatori in tutta l'UE.",
+          "correctAnswerDetail": "La risposta corretta è \"Definendo standard comuni di sicurezza e qualità\". Le regole comuni sui prodotti sono cresciute con il mercato unico e il Nuovo approccio della metà degli anni '80. Requisiti di sicurezza e controlli condivisi, come la marcatura CE, fanno sì che un prodotto venduto in un paese rispetti gli stessi standard in tutta l'UE.",
           "source": {
             "url": "https://commission.europa.eu/topics/business-and-industry/doing-business-eu/eu-product-safety-and-labelling/eu-product-requirements_it",
             "label": "Sito ufficiale UE"
@@ -1301,12 +1311,12 @@
             "Vietare subito tutte le auto",
             "Rendere l'UE climaticamente neutra entro il 2050",
             "Chiudere tutte le centrali",
-            "Uscire dall Accordo di Parigi"
+            "Uscire dall'Accordo di Parigi"
           ],
           "answer": 1,
-          "explanation": "Il Green Deal punta alla neutralità climatica entro il 2050.",
+          "explanation": "Il Green Deal punta a rendere l'UE climaticamente neutra entro il 2050.",
           "imageLink": "assets/quiz-images/eu-agenda/q01.png",
-          "correctAnswerDetail": "La risposta corretta e \"Rendere l'UE climaticamente neutra entro il 2050\". Il Green Deal europeo è stato lanciato nel dicembre 2019 e la Legge europea sul clima del 2021 ha reso vincolante l'obiettivo 2050. Sono stati fissati anche target intermedi al 2030.",
+          "correctAnswerDetail": "La risposta corretta è \"Rendere l'UE climaticamente neutra entro il 2050\". Il Green Deal europeo è stato presentato nel dicembre 2019. La Legge europea sul clima del 2021 ha reso vincolante l'obiettivo del 2050 e ha aggiunto un traguardo di riduzione delle emissioni per il 2030.",
           "source": {
             "url": "https://commission.europa.eu/strategy-and-policy/priorities-2019-2024/european-green-deal_it",
             "label": "Sito ufficiale UE"
@@ -1321,9 +1331,9 @@
             "Solo Copernicus"
           ],
           "answer": 1,
-          "explanation": "Horizon Europe e il principale programma UE per ricerca e innovazione.",
+          "explanation": "Horizon Europe è il principale programma dell'UE per ricerca e innovazione.",
           "imageLink": "assets/quiz-images/eu-agenda/q02.png",
-          "correctAnswerDetail": "La risposta corretta e \"Horizon Europe\". Horizon Europe e il programma quadro UE per ricerca e innovazione 2021-2027, successore di Horizon 2020 del periodo 2014-2020. Finanzia universita, imprese e centri di ricerca su tecnologie, salute, clima e digitale.",
+          "correctAnswerDetail": "La risposta corretta è \"Horizon Europe\". Horizon Europe va dal 2021 al 2027 e segue Horizon 2020 (2014-2020). Finanzia ricerca e nuove tecnologie in università, imprese ed enti pubblici.",
           "source": {
             "url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en?prefLang=it",
             "label": "Sito ufficiale UE"
@@ -1338,9 +1348,9 @@
             "Eliminare norme di cybersecurity"
           ],
           "answer": 1,
-          "explanation": "La strategia digitale copre connettivita, competenze, sicurezza e mercati equi.",
+          "explanation": "La strategia digitale riguarda connessioni, competenze, sicurezza e mercati online equi.",
           "imageLink": "assets/quiz-images/eu-agenda/q03.png",
-          "correctAnswerDetail": "La risposta corretta e \"Competenze digitali, infrastrutture, diritti e competitività\". L'agenda digitale UE combina obiettivi di lungo periodo, Digital Decade 2030, con regole recenti come DSA e DMA adottate nel 2022. L'idea e coniugare innovazione, tutela dei cittadini e concorrenza leale.",
+          "correctAnswerDetail": "La risposta corretta è \"Competenze, infrastrutture, diritti e competitività digitale\". Il Decennio digitale fissa obiettivi per il 2030, e due leggi approvate nel 2022, il DSA e il DMA, mettono regole alle grandi piattaforme online. Insieme cercano di far crescere l'innovazione proteggendo gli utenti e la concorrenza leale.",
           "source": {
             "url": "https://eur-lex.europa.eu/IT/legal-content/summary/digital-agenda-for-europe.html",
             "label": "Sito ufficiale UE"
@@ -1350,14 +1360,14 @@
           "question": "Qual è un obiettivo dell'EU Chips Act?",
           "options": [
             "Vietare i semiconduttori",
-            "Rafforzare la capacita europea sui semiconduttori",
+            "Rafforzare la capacità europea sui semiconduttori",
             "Tassare al 100% tutti gli smartphone importati",
             "Chiudere le fabbriche tech"
           ],
           "answer": 1,
-          "explanation": "Il Chips Act mira a rafforzare produzione e resilienza europea nei semiconduttori.",
+          "explanation": "Il Chips Act punta a produrre più semiconduttori in Europa e a dipendere meno da altre regioni.",
           "imageLink": "assets/quiz-images/eu-agenda/q04.png",
-          "correctAnswerDetail": "La risposta corretta e \"Rafforzare la capacita europea nei semiconduttori\". Il Chips Act europeo è entrato in vigore nel 2023 per ridurre dipendenze strategiche nelle tecnologie critiche. Punta ad aumentare resilienza industriale e produzione avanzata in Europa entro il 2030.",
+          "correctAnswerDetail": "La risposta corretta è \"Rafforzare la capacità europea sui semiconduttori\". Il Chips Act europeo è entrato in vigore nel 2023. L'Europa compra all'estero la maggior parte dei suoi chip, e la legge punta ad aumentare produzione e ricerca in Europa entro il 2030.",
           "source": {
             "url": "https://digital-strategy.ec.europa.eu/it/policies/european-chips-act",
             "label": "Sito ufficiale UE"
@@ -1372,9 +1382,9 @@
             "Eliminazione delle reti elettriche"
           ],
           "answer": 1,
-          "explanation": "L'UE punta a sicurezza energetica, diversificazione e transizione pulita.",
+          "explanation": "La politica energetica dell'UE punta su forniture sicure da più fonti e sul passaggio all'energia pulita.",
           "imageLink": "assets/quiz-images/eu-agenda/q05.png",
-          "correctAnswerDetail": "La risposta corretta e \"Diversificazione e transizione pulita\". La politica energetica UE oggi unisce sicurezza degli approvvigionamenti e decarbonizzazione, con forte accelerazione dal 2022. Iniziative come REPowerEU hanno spinto diversificazione delle fonti e sviluppo delle rinnovabili.",
+          "correctAnswerDetail": "La risposta corretta è \"Diversificazione e transizione pulita\". La guerra della Russia contro l'Ucraina ha provocato una crisi energetica nel 2022. Piani come REPowerEU hanno accelerato il passaggio ad altri fornitori e alle rinnovabili, riducendo anche le emissioni.",
           "source": {
             "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=LEGISSUM:energy",
             "label": "Sito ufficiale UE"
@@ -1389,26 +1399,26 @@
             "Vietare alle PMI di esportare"
           ],
           "answer": 1,
-          "explanation": "La strategia industriale rafforza competitività, innovazione e filiere resilienti.",
+          "explanation": "La strategia vuole un'industria europea più competitiva e meno esposta ai blocchi delle forniture.",
           "imageLink": "assets/quiz-images/eu-agenda/q06.png",
-          "correctAnswerDetail": "La risposta corretta e \"Migliorare competitività e resilienza strategica\". La strategia industriale UE, aggiornata nel 2020 e 2021, sostiene la doppia transizione verde-digitale e la tenuta delle catene del valore. L'obiettivo e rafforzare la base produttiva europea nei settori chiave.",
+          "correctAnswerDetail": "La risposta corretta è \"Migliorare competitività e resilienza strategica\". La strategia industriale, aggiornata nel 2020 e nel 2021, aiuta le fabbriche a diventare più verdi e digitali e cerca di ridurre la dipendenza da pochi fornitori esteri per materiali e componenti importanti.",
           "source": {
             "url": "https://www.consilium.europa.eu/it/policies/eu-industrial-policy/",
             "label": "Sito ufficiale UE"
           }
         },
         {
-          "question": "Perche la cybersecurity è prioritaria nell'agenda UE?",
+          "question": "Perché la sicurezza informatica è una priorità per l'UE?",
           "options": [
-            "Perche aumentano minacce a cittadini e infrastrutture",
-            "Perche internet sta finendo",
-            "Perche riguarda solo le banche",
-            "Perche ha sostituito la sanita"
+            "Perché aumentano le minacce a cittadini e infrastrutture",
+            "Perché internet sta finendo",
+            "Perché riguarda solo le banche",
+            "Perché ha sostituito la sanità"
           ],
           "answer": 0,
-          "explanation": "Le minacce cyber crescenti richiedono protezione di servizi e infrastrutture critiche.",
+          "explanation": "Gli attacchi informatici a servizi pubblici e sistemi importanti sono in aumento, quindi l'UE investe di più sulla sicurezza.",
           "imageLink": "assets/quiz-images/eu-agenda/q07.png",
-          "correctAnswerDetail": "La risposta corretta e \"Perche aumentano le minacce cyber a cittadini e infrastrutture\". La politica UE sulla cybersicurezza si e ampliata dalla direttiva NIS del 2016 alla NIS2 del 2022. Questo quadro rafforza prevenzione, risposta agli incidenti e protezione dei servizi essenziali.",
+          "correctAnswerDetail": "La risposta corretta è \"Perché aumentano le minacce a cittadini e infrastrutture\". L'UE ha approvato la sua prima direttiva sulla sicurezza informatica, la NIS, nel 2016, e l'ha sostituita con la più ampia NIS2 nel 2022. Le regole chiedono a energia, trasporti, sanità e altri servizi essenziali di proteggersi e di segnalare gli attacchi.",
           "source": {
             "url": "https://digital-strategy.ec.europa.eu/en/policies/cybersecurity-strategy",
             "label": "Sito ufficiale UE"
@@ -1417,22 +1427,22 @@
         {
           "question": "Cosa cerca di ridurre la politica di coesione UE?",
           "options": [
-            "Diversita culturale",
+            "Diversità culturale",
             "Divari regionali",
             "Commercio transfrontaliero",
             "Iscrizioni universitarie"
           ],
           "answer": 1,
-          "explanation": "La politica di coesione sostiene le regioni meno sviluppate e riduce le disuguaglianze.",
+          "explanation": "La politica di coesione aiuta le regioni più povere a recuperare terreno.",
           "imageLink": "assets/quiz-images/eu-agenda/q08.png",
-          "correctAnswerDetail": "La risposta corretta e \"Divari regionali\". La politica di coesione mira da decenni a ridurre le differenze economiche e sociali tra territori europei. Nei programmi 2021-2027 i fondi di coesione restano centrali per sviluppo equilibrato, occupazione e infrastrutture locali.",
+          "correctAnswerDetail": "La risposta corretta è \"Divari regionali\". Dagli anni '70 e '80 l'UE usa i fondi regionali per ridurre le differenze economiche e sociali tra le regioni. Nel periodo 2021-2027 restano una delle voci più grandi del bilancio.",
           "source": {
             "url": "https://www.europarl.europa.eu/factsheets/it/sheet/93/coesione-economica-sociale-e-territoriale",
             "label": "Sito ufficiale UE"
           }
         },
         {
-          "question": "Quale priorita UE riguarda l'occupazione giovanile?",
+          "question": "Quale priorità ha l'UE per il lavoro dei giovani?",
           "options": [
             "Scoraggiare l'apprendistato",
             "Promuovere competenze e accesso al lavoro",
@@ -1440,9 +1450,9 @@
             "Ridurre la formazione professionale"
           ],
           "answer": 1,
-          "explanation": "L'UE sostiene l'occupabilità con programmi su competenze e inserimento lavorativo.",
+          "explanation": "L'UE aiuta i giovani a fare esperienza e a trovare lavoro.",
           "imageLink": "assets/quiz-images/eu-agenda/q09.png",
-          "correctAnswerDetail": "La risposta corretta e \"Promuovere competenze e accesso al lavoro\". Tra le iniziative chiave c'e la Garanzia Giovani, avviata nel 2013 e rafforzata nel 2020. L'UE supporta formazione, apprendistato e inserimento lavorativo per migliorare le opportunità delle nuove generazioni.",
+          "correctAnswerDetail": "La risposta corretta è \"Promuovere competenze e accesso al lavoro\". La Garanzia Giovani è partita nel 2013 ed è stata rafforzata nel 2020. I fondi dell'UE pagano formazione, apprendistati e aiuto nel passaggio dalla scuola al primo lavoro.",
           "source": {
             "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/eu-employment-policies/youth-employment-support/youth-employment-initiative-yei_it",
             "label": "Sito ufficiale UE"
@@ -1457,9 +1467,9 @@
             "Solo isolamento commerciale"
           ],
           "answer": 1,
-          "explanation": "L'UE adotta approcci multilaterali, partenariati e quadri condivisi.",
+          "explanation": "L'UE collabora con altri paesi attraverso partenariati e regole comuni.",
           "imageLink": "assets/quiz-images/eu-agenda/q10.png",
-          "correctAnswerDetail": "La risposta corretta e \"Cooperazione tramite partenariati e politiche comuni\". L'UE affronta sfide globali con strumenti coordinati in commercio, clima, sviluppo e diplomazia. Programmi recenti come Global Gateway del 2021 mostrano un approccio basato su partnership di lungo periodo.",
+          "correctAnswerDetail": "La risposta corretta è \"Cooperazione tramite partenariati e politiche comuni\". Per affrontare i problemi globali l'UE unisce commercio, clima, sviluppo e diplomazia. Global Gateway, lanciato nel 2021, finanzia strade, energia e collegamenti digitali con i paesi partner.",
           "source": {
             "url": "https://www.eit.europa.eu/global-challenges",
             "label": "Sito ufficiale UE"
@@ -1471,9 +1481,9 @@
     "iconAlt": "Icona per {category}",
     "statsTotalAttempts": "Tentativi",
     "statsAccuracy": "Precisione",
-    "statsAccountSynced": "Sincronizzato con account",
-    "statsLocalOnly": "Solo locale",
-    "statsBestInCategory": "Migliore categoria",
+    "statsAccountSynced": "Salvato nel tuo account",
+    "statsLocalOnly": "Salvato su questo dispositivo",
+    "statsBestInCategory": "Migliore nell'argomento",
     "statsBestAttempt": "Miglior tentativo",
     "back": "Indietro"
   }
